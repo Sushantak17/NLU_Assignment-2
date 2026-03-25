@@ -21,8 +21,6 @@ NLU_Assignment2_Prob1/
 ├── data/
 │   ├── raw/              # Raw scraped text files
 │   ├── corpus.txt        # Cleaned tokenized corpus
-│   └── models/           # Saved Word2Vec models
-└── figures/              # All output plots
 ```
 
 ---
