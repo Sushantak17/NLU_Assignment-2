@@ -1,0 +1,957 @@
+
+==================================================
+# https://iitj.ac.in/main/en/faculty-members
+==================================================
+Faculty Members | Indian Institute of Technology Jodhpur | IIT Jodhpur
+###147852369$$$_RedirectToLoginPage_%%%963258741!!!
+Faculty Members
+The Institute has appointed Faculty Members with background in different disciplines. They are organised through the following academic Departments, Schools, IDRPs,  and Centers:
+Departments
+Bioscience & Bioengineering
+Chemistry Engineering
+Chemical Engineering
+Civil and Infrastructure Engineering
+Computer Science & Engineering
+Electrical Engineering
+Mathematics Engineering
+Mechanical Engineering
+Metallurgical and Materials Engineering
+Physics Engineering
+Schools
+School of Artificial Intelligence & Data Science (SAIDE)
+School of Design
+(SOD)
+School of Liberal Arts
+(SOLA)
+School of Management & Entrepreneurship (SME)
+Centres
+Center for Education & Technology for Education (CETE)
+Center for Technology Foresight and Policys (CTFP)
+Center for Emerging Technologies for Sustainable Development (CETSD)
+IDRPs / IDRCs
+Centre for AIoT and Application
+Space Technology
+Digital Humanities
+Robotics & Mobility Systems
+Quantum Information and Computation
+IITJ-AIIMSJ Medical Technologies Center
+Centre for Digital Health
+Important links
+CCCD @ IITJ
+Recruitment
+Correspondence
+RTI
+Tenders
+Techscape
+Contact
+Old Website
+NCCR Portal
+How To Reach IITJ
+Institute Repository
+Donations
+Web Policy
+Web Information Manager
+Feedback
+CERT-IN
+Help
+NIRF
+Internal Committee
+Intranet Links
+Digital Infrastructure & Automation
+, IIT Jodhpur.
+N.H. 62, Nagaur Road, Karwar, Jodhpur - 342030, Rajasthan (India)
+For any comments/enquiries/feedback, please email the
+WIM
+.
+Last Updated : 18 Mar 2026 - 03:07 PM
+###147852369$$$_RedirectToLoginPage_%%%963258741!!!
+arrow_downward
+
+==================================================
+# https://iitj.ac.in/People/List?dept=computer-science-engineering&c=1c8346b0-07a4-401e-bce0-7f571bb4fabd
+==================================================
+People | Computer Science & Engineering | IIT Jodhpur
+###147852369$$$_RedirectToLoginPage_%%%963258741!!!
+Faculty Members
+Gaurav Harit
+Professor
+email
+gharit[at]iitj[dot]ac[dot]in
+call
+0291 280 1253
+school
+PhD. Indian Institute of Technology Delhi
+Image and Video Analysis
+Mayank Vatsa
+Professor
+email
+mvatsa[at]iitj[dot]ac[dot]in
+call
+0291 280 1266
+school
+PhD. West Virginia University
+Computer Vision; Machine Learning; Deep Learning; Biometrics; Trusted AI
+Richa Singh
+Professor
+email
+richa[at]iitj[dot]ac[dot]in
+call
+0291 280 1267
+school
+PhD. West Virginia University
+Machine Learning; Pattern Recognition; Biometrics; Forensics; Trusted AI
+Avinash Sharma
+Associate Professor
+email
+avinashsharma[at]iitj[dot]ac[dot]in
+call
+0291 280 1275
+school
+PhD. INRIA Rhone-Alpes, France
+3D Computer Vision (Human Digitization and Terrain Modelling); Geometry Processing; Graph Spectral Analysis; Applied ML for CogSci/Robotics/GIS
+Debasis Das
+Associate Professor
+email
+debasis[at]iitj[dot]ac[dot]in
+call
+0291 280 1261
+school
+Ph.D: Indian Institute of Technology, Patna
+Vehicular Ad-Hoc Networks (VANETs) / V2X systems, Artificial Intelligence (AI), Urban Intelligence, Distributed Deep Learning, Cryptography, and blockchain security
+Deepak Mishra
+Associate Professor
+email
+dmishra[at]iitj[dot]ac[dot]in
+call
+0291 280 1262
+school
+PhD. Indian Institute of Technology Delhi
+Machine Learning; Medical Image Analysis; Biomedical Circuits and Systems; Polarization Imaging
+Dip Sankar Banerjee
+Associate Professor
+email
+dipsankarb[at]iitj[dot]ac[dot]in
+call
+0291 280 1272
+school
+PhD. International Institute of Information Technology Hyderabad
+High Performance Computing; Computer Architecture; Data Analytics
+Pallavi Jain
+Associate Professor
+email
+pallavi[at]iitj[dot]ac[dot]in
+call
+0291 280 1270
+school
+PhD. Dayalbagh Educational Institute (Deemed University)
+Parameterized Complexity and Algorithms; Kernelization; Computational Social Choice Theory; Graph Algorithms
+Suchetana Chakraborty
+Associate Professor
+email
+suchetana[at]iitj[dot]ac[dot]in
+call
+0291 280 1273
+school
+PhD. Indian Institute of Technology Guwahati
+Wireless sensor and mobile ad hoc networks; Distributed Systems; Ubiquitous Computing; Edge Computing and IoT
+Sumit Kalra
+Associate Professor
+email
+sumitk[at]iitj[dot]ac[dot]in
+call
+0291 280 1259
+school
+PhD. Indian Institute of Technology Kanpur
+Software Architecture; Data Analytics; IoT; Smart Healthcare
+Yashaswi Verma
+Associate Professor
+email
+yashaswi[at]iitj[dot]ac[dot]in
+call
+0291 280 1260
+school
+PhD. International Institute of Information Technology Hyderabad
+Applied Machine Learning; Computer Vision
+Anand Mishra
+Assistant Professor
+email
+mishra[at]iitj[dot]ac[dot]in
+call
+0291 280 1264
+school
+PhD. International Institute of Information Technology Hyderabad
+Computer Vision; Deep Learning; Knowledge Graph; Multimodal Machine Learning
+Angshuman Paul
+Assistant Professor
+email
+apaul[at]iitj[dot]ac[dot]in
+call
+0291 280 1274
+school
+PhD. Indian Statistical Institute Kolkata
+Synthesis and Analysis of Medical Images; Deep Learning; Computer Vision
+Hardik Jain
+Assistant Professor
+email
+hardik[dot]jain[at]iitj[dot]ac[dot]in
+call
+0291 280 1276
+school
+PhD. Technical University Berlin, Germany
+3D Computer Vision, Edge AI, VR/AR Visualization
+Mohit Kumar Jangid
+Assistant Professor
+email
+mjangid[at]iitj[dot]ac[dot]in
+call
+0291 280 1271
+school
+The Ohio State University, Columbus, USA
+Automated Formal Verification; System Security and Privacy; Trusted Execution Environment; Cryptography and Protocol Design
+Nitin Awathare
+Assistant Professor
+email
+nitina[at]iitj[dot]ac[dot]in
+call
+0291 280 1280
+school
+PhD. Indian Institute of Technology, Bombay
+Distributed Systems; Blockchain; Payment Channel Network; System Architecture
+Palash Das
+Assistant Professor
+email
+palashdas[at]iitj[dot]ac[dot]in
+call
+0291 280 1256
+school
+PhD. Indian Institute of Technology Guwahati
+Computer Architecture; Near-Memory Processing; Hardware Designing; Machine Learning Accelerators
+Pratik Mazumder
+Assistant Professor
+email
+pratikm[at]iitj[dot]ac[dot]in
+call
+0291 280 1255
+school
+PhD. Indian Institute of Technology Kanpur
+Few-Shot Learning; Zero-Shot Learning; Incremental Learning; Deep Learning; Computer Vision; Machine Learning
+Romi Banerjee
+Assistant Professor
+email
+romibanerjee[at]iitj[dot]ac[dot]in
+call
+0291 280 1269
+school
+PhD. Calcutta University, Indian Statistical Institute
+Embodied Cognitive Architectures; Artificial General Intelligence; Computing with Words; Natural Language Understanding
+Sidharth Sharma
+Assistant Professor
+email
+sidharth[at]iitj[dot]ac[dot]in
+call
+0291 280 1258
+school
+Indian Institute of Technology Bombay
+Network Systems for AI at Scale; Self-Optimizing and Resilient Networks; Network Softwarization and Management; Performance Modelling
+Susil Kumar Mohanty
+Assistant Professor
+email
+susilmohanty[at]iitj[dot]ac[dot]in
+call
+0291 280 1281
+school
+Ph.D. : Indian Institute of Technology Patna
+Blockchain and Off-chain Technologies, Payment Channel Networks, Cybersecurity and Privacy, Applied Cryptography, Zero-Knowledge Proofs, Decentralized & Secure AI/ML
+Tanmay Inamdar
+Assistant Professor
+email
+taninamdar[at]iitj[dot]ac[dot]in
+call
+0291 280 1268
+school
+PhD. The University of Iowa
+Approximation Algorithms; Computational Geometry; Parameterized Complexity; Graph Algorithms
+Vimal Raj Sharma
+Assistant Professor
+email
+vimalraj[at]iitj[dot]ac[dot]in
+call
+0291 280 1257
+school
+PhD. Indian Institute of Technology, Kanpur
+Complexity Theory; Graph Algorithms; Theoretical Computer Science
+Important links
+CCCD @ IITJ
+Recruitment
+Correspondence
+RTI
+Tenders
+Techscape
+Contact
+Old Website
+NCCR Portal
+How To Reach IITJ
+Institute Repository
+Donations
+Web Policy
+Web Information Manager
+Feedback
+CERT-IN
+Help
+NIRF
+Internal Committee
+Intranet Links
+Digital Infrastructure & Automation
+, IIT Jodhpur.
+N.H. 62, Nagaur Road, Karwar, Jodhpur - 342030, Rajasthan (India)
+For any comments/enquiries/feedback, please email the
+WIM
+.
+Last Updated : 19 Mar 2026 - 12:51 AM
+arrow_downward
+
+==================================================
+# https://iitj.ac.in/People/List?dept=chemistry&c=1c8346b0-07a4-401e-bce0-7f571bb4fabd
+==================================================
+People | Chemistry | IIT Jodhpur
+###147852369$$$_RedirectToLoginPage_%%%963258741!!!
+Faculty Members
+Ananya Debnath
+Professor
+email
+ananya[at]iitj[dot]ac[dot]in
+call
+0291 280 1307
+school
+Ph.D.: Indian Institute of Science Bangalore
+Theoretical and Computational Chemistry
+Atul Kumar
+Professor
+email
+atulk[at]iitj[dot]ac[dot]in
+call
+0291 280 1304
+school
+Ph.D.: Indian Institute of Technology Madras
+Quantum Information Processing
+Manikandan Paranjothy
+Professor
+email
+pmanikandan[at]iitj[dot]ac[dot]in
+call
+0291 280 1306
+school
+Ph.D.: Indian Institute of Technology Kanpur
+Theoretical and Computational Chemistry, Chemical Reaction Dynamics
+Rakesh Kumar Sharma
+Professor
+email
+rks[at]iitj[dot]ac[dot]in
+call
+0291 280 1303
+school
+Ph.D.: Indian Institute of Science Bangalore
+Catalysis for Energy and Stereocontrol, Feedstock Chemistry, Fuel and Lubricants, Energy Storage and Water Treament Technology
+Samanwita Pal
+Professor
+email
+samanwita[at]iitj[dot]ac[dot]in
+call
+0291 280 1305
+school
+Ph.D.: Indian Institute of Technology Madras
+Solution and solid state NMR and NQR spectroscopy
+Dibyendu Kumar Sasmal
+Associate Professor
+email
+sasmal[at]iitj[dot]ac[dot]in
+call
+0291 280 1314
+school
+Ph.D.: Indian Association for the Cultivation of Science
+Experimental Physical Chemistry, Fluorescence Spectroscopy and Imaging, Biophysical Chemistry
+Nirmal Kumar Rana
+Associate Professor
+email
+nirmalrana[at]iitj[dot]ac[dot]in
+call
+0291 280 1311
+school
+Ph.D.: Indian Institute of Technology Kanpur
+Asymmetric Synthesis & Continuous Flow Chemistry
+Ramesh K Metre
+Associate Professor
+email
+rkmetre[at]iitj[dot]ac[dot]in
+call
+0291 280 1309
+school
+Ph.D.: Indian Institute of Technology Kanpur
+Main-group organometallic chemistry,Coordination polymers,Inorganic-organic hybrid materials and Metal phosphonate and phosphate chemistry
+Rohan D Erande
+Associate Professor
+email
+rd[dot]erande[at]iitj[dot]ac[dot]in
+call
+0291 280 1312
+school
+Ph.D. : Indian Institute of Technology Kanpur
+Synthesis of Natural Products & Medicinally Active Compounds, Method Development - Lewis Acid Catalysis, Organocatalysis, Organometallic Catalysis
+Sandip Murarka
+Associate Professor
+email
+sandipmurarka[at]iitj[dot]ac[dot]in
+call
+0291 280 1310
+school
+Ph.D.: University of Muenster, Germany
+Photoinduced Synthetic Transformations, Electro-organic synthesis, Radical Chemistry, C-H Functionalizations, Transition Metal Catalysis, Medicinal Chemistry
+Koushambi Mitra
+Assistant Professor
+email
+kmitra[at]iitj[dot]ac[dot]in
+call
+0291 280 1349
+school
+PhD: Indian Institute of Science
+Chemical Biology: organic synthesis, quantitative reporters, cell and organism imaging, organelle biology
+Mayank Gupta
+Assistant Professor
+email
+gmayank[at]iitj[dot]ac[dot]in
+call
+0291-280-1321
+school
+Ph.D: Indian Institute of Technology Kanpur
+Milan Kumar Hazra
+Assistant Professor
+email
+milanhazra[at]iitj[dot]ac[dot]in
+call
+0291 280 1308
+school
+Ph.D: Indian Institute of Science
+Theoretical Physical Chemistry and Computational Biophysics
+Monika Gupta
+Assistant Professor
+email
+mgupta[at]iitj[dot]ac[dot]in
+call
+0291 280 1315
+school
+Ph.D.: Indian Institute of Science Education and Research Mohali
+Functional Organic Materials (Design and Synthesis), Supramolecular Chemistry, Physical Organic Chemistry
+Pragati Pandey
+Assistant Professor
+email
+ppandey[at]iitj[dot]ac[dot]in
+call
+0291 280 1320
+school
+Ph.D.: Indian Institute of Technology Kanpur
+Organometallic and Coordination Chemistry of Rare Earth Elements and their Applications in Functional Molecular Materials, (Photo)catalysis, and Small Molecule Activation
+Rahul Gera
+Assistant Professor
+email
+rahulgera[at]iitj[dot]ac[dot]in
+call
+0291 280 1316
+school
+Ph. D.: Tata Institute of Fundamental Research - Mumbai
+Spectroscopy, Molecular Self-assemblies, Photophysics and Photochemistry
+Shyam Kumar Banjare
+Assistant Professor
+email
+shyambanjare[at]iitj[dot]ac[dot]in
+call
+0291 280 1319
+school
+Ph.D.: National Institute of Science Education and Research (NISER), Bhubaneswar
+Research Interests in Transition Metal Catalysis, N-Heterocyclic Carbene Chemistry, and Organic Synthesis
+Subrata Chakraborty
+Assistant Professor
+email
+subrata[at]iitj[dot]ac[dot]in
+call
+0291 280 1313
+school
+Ph.D.: University of Zurich, Switzerland
+Organometallics, Homogeneous Catalysis
+Suresh Sarkar
+Assistant Professor
+email
+sarkar[at]iitj[dot]ac[dot]in
+call
+0291 280 1346
+school
+Ph.D.: Indian association for the cultivation of Science
+Nanomaterials; NIR-Quantum dots; Spectroscopy; Surface Chemistry; Shape control; Photo-catalysis; photo-voltaics; cell-imaging
+Swati Jindal
+Assistant Professor
+email
+sjindal[at]iitj[dot]ac[dot]in
+call
+0291 280 1317
+school
+Ph.D: Indian Institute of Technology , Kanpur
+Synthetic Materials Chemistry/Hybrid Porous Frameworks (MOFs/COFs)
+Vivek Wakchaure
+Assistant Professor
+email
+vivekwakchaure[at]iitj[dot]ac[dot]in
+call
+0291 280 1318
+school
+Ph.D.: CSIR -National Chemical Laboratory (NCL), Pune, Maharashtra
+Target-Oriented Organic Synthesis; Multispin Molecular Architectures; Spin-Active Organic Materials; Two-Dimensional (2D) Polymers.
+Important links
+CCCD @ IITJ
+Recruitment
+Correspondence
+RTI
+Tenders
+Techscape
+Contact
+Old Website
+NCCR Portal
+How To Reach IITJ
+Institute Repository
+Donations
+Web Policy
+Web Information Manager
+Feedback
+CERT-IN
+Help
+NIRF
+Internal Committee
+Intranet Links
+Digital Infrastructure & Automation
+, IIT Jodhpur.
+N.H. 62, Nagaur Road, Karwar, Jodhpur - 342030, Rajasthan (India)
+For any comments/enquiries/feedback, please email the
+WIM
+.
+Last Updated : 19 Mar 2026 - 12:51 AM
+arrow_downward
+
+==================================================
+# https://iitj.ac.in/People/List?dept=bioscience-bioengineering&c=1c8346b0-07a4-401e-bce0-7f571bb4fabd
+==================================================
+People | Bioscience & Bioengineering | IIT Jodhpur
+###147852369$$$_RedirectToLoginPage_%%%963258741!!!
+Faculty Members
+Amit Kumar Mishra
+Professor
+email
+amit[at]iitj[dot]ac[dot]in
+call
+0291 280 1206
+school
+Ph.D.: National Brain Research Centre
+Cellular and Molecular Neuroscience, Cell Cycle Regulation and Cancer
+Meenu Chhabra
+Professor
+email
+meenuchhabra[at]iitj[dot]ac[dot]in
+call
+0291 280 1205
+school
+PhD. Indian Institute of Technology Delhi
+Biological Science & Bio-Engineering: Renewable Bioenergy Bioremediation
+Mitali Mukerji
+Professor
+email
+mitali[at]iitj[dot]ac[dot]in
+call
+0291 280 1217
+school
+PhD. Indian Institute of Science, Bangalore
+Genomics, Human molecular genetics, functional genomics of Alu repeats, Ayurgenomics, genetics of rare diseases
+Surajit Ghosh
+Professor
+email
+sghosh[at]iitj[dot]ac[dot]in
+call
+0291 280 1212
+school
+PhD. Indian Institute of Technology Kanpur
+Chemical Neurobiology, Chemical Biology and Cancer Biology
+Sushmita Jha
+Professor
+email
+sushmitajha[at]iitj[dot]ac[dot]in
+call
+0291 280 1204
+school
+PhD (Cell and Molecular Physiology), University of North Carolina at Chapel Hill, USA
+Cell and Molecular Physiology, Immunology, and Neuroscience
+Indranil Banerjee
+Associate Professor
+email
+indranil[at]iitj[dot]ac[dot]in
+call
+0291 280 1214
+school
+Ph. D.: Indian Institute of Technology Kharagpur
+Tissue engineering; Regenerative medicine; Biomaterials; Theranostic systems; Bio microfluidic
+Neha Jain
+Associate Professor
+email
+njain[at]iitj[dot]ac[dot]in
+call
+0291 280 1210
+school
+PhD. Indian Institute of Science Education and Research Mohali
+Amyloids, Biofilms, Neurodegeneration, Molecular Biophysics, Microbiology
+Pankaj Yadav
+Associate Professor
+email
+pyadav[at]iitj[dot]ac[dot]in
+call
+0291 280 1211
+school
+Statistical Genetics, Deep Learning, Big Data Analytics
+Priyanka Singh
+Associate Professor
+email
+priyankasingh[at]iitj[dot]ac[dot]in
+call
+0291 280 1208
+school
+PhD. University of Muenster
+Cellular & Molecular Biology
+Raviraj Vankayala
+Associate Professor
+email
+rvankayala[at]iitj[dot]ac[dot]in
+call
+0291 280 1215
+school
+PhD. National Tsing Hua University
+Nanobiotechnology; Biomaterials; Drug Delivery; Theranostics; Photomedicine
+Shankar Manoharan
+Associate Professor
+email
+shankarmanoharan[at]iitj[dot]ac[dot]in
+call
+0291 280 1209
+school
+Ph.D: Madurai Kamaraj University
+Molecular Microbiology, Host-Microbe Interaction, Genomics and Metagenomics
+Sudipta Bhattacharyya
+Associate Professor
+email
+sudipta[at]iitj[dot]ac[dot]in
+call
+0291 280 1213
+school
+PhD. Indian Institute of Technology Kharagpur
+Structural Biology, Enzyme Chemistry, Protein Engineering
+Ayan Sadhukhan
+Assistant Professor
+email
+ayansadhukhan[at]iitj[dot]ac[dot]in
+call
+0291 280 1221
+school
+Ph.D: Indian Institute of Technology Guwahati
+Plant Functional Genomics, Biotechnology, Population Genetics, Abiotic Stress Tolerance
+Balakumaran Chandrasekar
+Assistant Professor
+email
+balakumaran[at]iitj[dot]ac[dot]in
+call
+0291 280 1219
+school
+Ph.D: University of Bonn, Germany/Max Planck Institute of Plant Breeding Research, Cologne, Germany
+Glycobiology, Plant-Pathogen interactions, Fungal Pathogens, Fungal Effector Biology, Carbohydrate-active enzymes, Plant Genetics and Chemical Biology
+Dinesh Ahirwar
+Associate Professor
+email
+dineshahirwar[at]iitj[dot]ac[dot]in
+call
+0291 280 1222
+school
+Ph.D: Sanjay Gandhi Postgraduate Institute of Medical Sciences
+Host-tumor interaction, Drug resistance, Immunotherapy
+Sucharita Dey
+Assistant Professor
+email
+sdey[at]iitj[dot]ac[dot]in
+call
+0291 280 1218
+school
+PhD. Bose Institute Kolkata
+Principles of protein robustness to mutation, Functional role of protein quaternary structure in mutation and disease, Prediction of disease mutations, Identifying structural determinants of inter-subunit communication -- Allostery
+Important links
+CCCD @ IITJ
+Recruitment
+Correspondence
+RTI
+Tenders
+Techscape
+Contact
+Old Website
+NCCR Portal
+How To Reach IITJ
+Institute Repository
+Donations
+Web Policy
+Web Information Manager
+Feedback
+CERT-IN
+Help
+NIRF
+Internal Committee
+Intranet Links
+Digital Infrastructure & Automation
+, IIT Jodhpur.
+N.H. 62, Nagaur Road, Karwar, Jodhpur - 342030, Rajasthan (India)
+For any comments/enquiries/feedback, please email the
+WIM
+.
+Last Updated : 19 Mar 2026 - 12:51 AM
+arrow_downward
+
+==================================================
+# https://iitj.ac.in/People/List?dept=civil-and-infrastructure-engineering&c=1c8346b0-07a4-401e-bce0-7f571bb4fabd
+==================================================
+People | Civil and Infrastructure Engineering | IIT Jodhpur
+###147852369$$$_RedirectToLoginPage_%%%963258741!!!
+Faculty Members
+Deepak Swami
+Associate Professor
+email
+dswami[at]iitj[dot]ac[dot]in
+call
+0291 280 1669
+school
+Ph.D Indian Institute of Technology, Roorkee
+Water resources, groundwater flow and contaminant transport modeling, One Health in agriculture, dynamic plant uptake, and parameter estimation
+Deepika Bhattu
+Associate Professor
+email
+dbhattu[at]iitj[dot]ac[dot]in
+call
+0291 280 1654
+school
+Ph.D. (Environmental Engineering): Indian Institute of Technology Kanpur
+Emission sources, characterization and secondary aerosol formation potential; Real-time aerosol measurements using mass spectrometery techniques; Source apportionment techniques; Physical, chemical and hygroscopic properties of atmospheric aerosols and cloud condensation nuclei (CCN) activity
+Ranju Mohan
+Associate Professor
+email
+ranju[at]iitj[dot]ac[dot]in
+call
+0291 280 1657
+school
+PhD. Indian Institute of Technology Madras
+Traffic flow theory; Macroscopic and Microscopic modelling of traffic flow; Connected and autonomous vehicles; Dynamic Traffic Assignment
+Trishikhi Raychoudhury
+Associate Professor
+email
+trishikhi[at]iitj[dot]ac[dot]in
+call
+0291 280 1663
+school
+PhD. McGill University, Canada
+Environmental Engineering: colloid filtration; contaminant fate and transport; water treatment; applications and implications of nanotechnology
+Aali Pant
+Assistant Professor
+email
+aalipant[at]iitj[dot]ac[dot]in
+call
+0291 280 1664
+school
+PhD. Indian Institute of Technology Delhi
+Geotechnical Engineering, Application of Geosynthetics
+Akshay Gupta
+Assistant Professor
+email
+akshaygupta[at]iitj[dot]ac[dot]in
+call
+0291 280 1672
+school
+PhD. : Indian Institute of Technology Roorkee
+Traffic Engineering, Human Factors, Driving Behaviour, Road Safety, ITS and Transit Accessibility
+Amit Kumar Rathi
+Assistant Professor
+email
+akrathi[at]iitj[dot]ac[dot]in
+call
+0291 280 1656
+school
+Ph.D. (Structural Engineering): Indian Institute of Technology Guwahati
+Structural Engineering; RCC Design; Steel Structures and Pre-Engineered Buildings; Reliability Analysis and Design; Uncertainty Quantification; Stochastic Modelling and Mechanics; Composite Materials; Vibration Control and Structural Health Monitoring
+Amit Sharma
+Assistant Professor
+email
+amit[dot]sharma[at]iitj[dot]ac[dot]in
+call
+0291 280 1658
+school
+Ph.D.(Environmental Engineering): Indian Institute of Technology Madras
+Atmospheric Chemistry; Air Pollution; Climate change; Impact on crops and human health
+Anusha S Basavaraj
+Assistant Professor
+email
+anushabasavaraj[at]iitj[dot]ac[dot]in
+call
+0291 280 1676
+school
+PhD: Indian Institute of Technology Madras, Chennai, Tamil Nadu
+Quantitative Sustainability Assessment; Life cycle assessment; Alternative Construction Methods; Low Carbon Construction
+Bhupendra Singh
+Assistant Professor
+email
+bhupendra[at]iitj[dot]ac[dot]in
+call
+0291 280 1659
+school
+PhD. Indian Institute of Technology Roorkee
+Pavement Materials; Pavement Analysis; Pavement Design; Sustainable Pavement Materials
+Debanjan Guha Roy
+Assistant Professor
+email
+dguharoy[at]iitj[dot]ac[dot]in
+call
+0291 280 1653
+school
+Dual-badged PhD. Indian Institute of Technology Bombay and Monash University
+Rock Mechanics; Engineering Geology; Energy Geomechanics; Landslide.
+Mayank Suman
+Assistant Professor
+email
+mayanksuman[at]iitj[dot]ac[dot]in
+call
+0291 280 1665
+school
+PhD. Indian Institute of Technology Kharagpur
+Effect of changing climate on hydrological extremes; Climate change mitigation strategies; Remote sensing application in hydrology
+Monika Dubey
+Assistant Professor
+email
+monikadubey[at]iitj[dot]ac[dot]in
+call
+0291 280 1668
+school
+PhD. Indian Institute of Technology Roorkee
+Water and wastewater treatment; Monitoring and removal of emerging contaminants; Bioremediation; Biotransformation of trace organic pollutants; Risk assessment for water reuse
+P Ravi Prakash
+Assistant Professor
+email
+rp[at]iitj[dot]ac[dot]in
+call
+0291 280 1661
+school
+PhD. Indian Institute of Technology Gandhinagar
+Computational Mechanics; Structural Fire Engineering; Application of AI in Structural Engineering, Building Information Modelling (BIM)
+Pradeep Kumar Dammala
+Assistant Professor
+email
+pkdammala[at]iitj[dot]ac[dot]in
+call
+0291 280 1655
+school
+Ph.D. (Geotechnical Engineering): Indian Institute of Technology Guwahati
+Soil Dynamics, Seismic Soil Liquefaction, Seismic Soil Structure Interaction, Monopile Foundations, Sand Dune Dynamics, Computational Fluid Dynamics, Sustainable Geotechnics
+Sanhita Das
+Assistant Professor
+email
+sanhitadas[at]iitj[dot]ac[dot]in
+call
+0291 280 1666
+school
+PhD. Indian Institute of Science Bangalore
+Computational Mechanics; Constitutive Modelling; Smart Materials; Amorphous Materials
+Saran Aadhar
+Assistant Professor
+email
+saran[dot]aadhar[at]iitj[dot]ac[dot]in
+call
+0291 280 1662
+school
+PhD. Indian Institute of Technology Gandhinagar
+Surface Hydrology; Hydroclimatic extremes; Hydrologic modeling in natural and anthropogenic climate; Impact of climate variability and climate change on water resources
+Sarath Chandra Reddy Nallala
+Assistant Professor
+email
+scnallala[at]iitj[dot]ac[dot]in
+call
+0291 280 1675
+school
+PhD (Geotechnical Engineering) : City University of Hong Kong
+Multiscale mechanics of granular materials with emphasis on experimental micromechanics, discrete element modelling, laboratory validation of particle-scale simulations, and tribological behavior of geomaterials, with applications in geotechnical and geological engineering.
+Shuvajit Mukherjee
+Assistant Professor
+email
+shuvajit[at]iitj[dot]ac[dot]in
+call
+0291 280 1671
+school
+PhD. Indian Institute of Science Bengaluru
+Metamaterials; Wave propagation; Computational mechanics; Sandwich composites
+Sreejith Krishnan
+Assistant Professor
+email
+skrishnan[at]iitj[dot]ac[dot]in
+call
+0291 280 1670
+school
+PhD. Indian Institute of Technology Delhi
+Material Characterization; Cement Chemistry; Concrete Technology; Durability and Repair of Structures;
+Subham Jain
+Assistant Professor
+email
+sjain[at]iitj[dot]ac[dot]in
+call
+0291 280 1673
+school
+Ph.D: Indian Institute of Technology, Kanpur
+Pavement functional evaluation, Aggregate shape characterization
+Tekcham Gishan Singh
+Assistant Professor
+email
+tekcham[at]iitj[dot]ac[dot]in
+call
+0291 280 1660
+school
+PhD. Indian Institute of Technology Guwahati
+Steel structure testing and design, high-strength steel, tubular and thin-walled structures, concrete-filled steel tubes, fire-resistant structural design, steel corrosion and retrofitting, sustainable infrastructure.
+Yogiraj Sargam
+Assistant Professor
+email
+ysargam[at]iitj[dot]ac[dot]in
+call
+0291 280 1674
+school
+Ph.D. Iowa State University, USA
+Carbon Capture, Utilization, and Storage (CCUS), Waste valorization, Nanomaterials, Cement-based materials
+Important links
+CCCD @ IITJ
+Recruitment
+Correspondence
+RTI
+Tenders
+Techscape
+Contact
+Old Website
+NCCR Portal
+How To Reach IITJ
+Institute Repository
+Donations
+Web Policy
+Web Information Manager
+Feedback
+CERT-IN
+Help
+NIRF
+Internal Committee
+Intranet Links
+Digital Infrastructure & Automation
+, IIT Jodhpur.
+N.H. 62, Nagaur Road, Karwar, Jodhpur - 342030, Rajasthan (India)
+For any comments/enquiries/feedback, please email the
+WIM
+.
+Last Updated : 19 Mar 2026 - 12:51 AM
+arrow_downward

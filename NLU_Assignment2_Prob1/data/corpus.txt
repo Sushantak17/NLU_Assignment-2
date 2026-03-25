@@ -1,0 +1,776 @@
+policy indian institute technology jodhpur iit jodhpur quality guidelines accordance with gigw
+the use emblem logo proper ratio and colour prominently displayed the homepage the homescreen the app
+ownership information displayed the homepage homescreen and all important entry pages screens the app and each subsequent page screen standalone entity terms ownership navigation and context
+source all documents not owned the dept
+that have been reproduced part full mentioned
+due permissions have been obtained for publishing any protected copyright
+homepage homescreen the app displays the last updated reviewed date
+size format and usage instructions provided for all downloadable notification document form scheme service and recruitment notice the following should clearly listed the app purpose procedure apply applicable recruitment notices news and press releases are removed from the app and placed into the archives per the archival policy
+and mechanism place keep the information date
+providing complete details important functionaries the government organisation and this linked from the homepage homescreen and all relevant places the app
+forms and mechanism place ensure timely response queries received through the
+app provides prominent link the has been tested multiple browsers
+hindi regional language fonts have been tested popular browsers for any inconsistency loss layout
+the app has readily available help section linked from all pages the
+uses cascading style sheets css control layouts styles and incorporates responsive design features ensure that the interface displays well different screen sizes
+readable even when style sheets are switched off not loaded
+proper page title and language attribute along with metadata for page like keywords and description are minimum prescribed the guidelines present the homepage homescreen and all subsequent data tables have been provided with the page prints correctly the nic.in gov.in domain
+educational institutions and research and academic institutions the government organisation must ensure consistent user experience and visual identities across all its the language free from spelling and accessibility guidelines accordance with gigw
+all non-text that presented the user has text alternative that serves the equivalent purpose except controls input non-text control accepts user input then has name that describes its purpose refer success criterion
+for additional requirements for controls and that accepts user input time-based media non-text time-based media then text alternatives least provide descriptive identification the non-text refer guideline
+for additional requirements for media test non-text test exercise that would invalid presented text then text alternatives least provide descriptive identification the non-text sensory non-text primarily intended create specific sensory experience then text alternatives least provide descriptive identification the non-text captcha the purpose non-text confirm that being accessed person rather than computer then text alternatives that identify and describe the purpose the non-text are provided and alternative forms captcha using output modes for different types sensory perception are provided accommodate different disabilities and decoration formatting invisible non-text pure decoration used only for visual formatting not presented users then implemented way that can ignored assistive technology
+conveyed through presentation can programmatically determined are when the sequence which presented affects its meaning correct reading sequence can and operating not rely solely sensory characteristics components such shape color size visual location orientation does not restrict its view and operation single display orientation such portrait landscape unless specific display orientation essential
+colour not used the only visual means conveying information indicating action prompting response distinguishing visual element
+any audio page plays automatically for more than seconds either mechanism available pause stop the audio mechanism available control audio volume independently from the overall system volume level
+the visual presentation text and images text has contrast ratio least
+except for the except for captions and images text text can resized without assistive technology percent without the technologies being used can achieve the visual presentation text used convey information rather essential particular presentation text essential the information being conveyed and use images for representing text should limited
+can presented without loss information functionality and without requiring scrolling two vertical scrolling width equivalent css pixels horizontal scrolling height equivalent css pixels and except for parts the which require two-dimensional layout for usage meaning
+the visual presentation the following has contrast ratio least against adjacent colour user interface components visual information required identify user interface components and states except for inactive components where the appearance the component determined the user agent and not modified the author graphical objects parts graphics required understand the except when particular presentation graphics essential the information being conveyed
+languages that support the following text style properties loss functionality occurs setting all the following and line height line spacing least
+times the font size spacing following paragraphs least times the font size letter spacing tracking least
+times the font size word spacing least
+times the font size and exception human languages and scripts that not make use one more these text style properties written text can conform using only the properties that exist for that combination language and script
+where receiving and then removing pointer hover keyboard focus triggers additional become visible and dismissible mechanism available dismiss the additional without moving pointer hover keyboard focus unless the additional communicates input error does not obscure replace other hover-able pointer hover can trigger the additional then the pointer can moved over the additional without the additional disappearing and persistent the additional remains visible until the hover focus trigger removed the user dismisses its information longer valid
+all functionality the operable through keyboard interface without requiring specific timings for individual keystrokes except where the underlying function requires keyboard focus can moved component the page using keyboard interface then focus can moved away from that component using only keyboard interface and requires more than unmodified arrow tab keys other standard exit methods the user advised the method for moving focus away
+keyboard shortcut implemented using only letter including upper- and lower-case letters punctuation number symbol characters then least one the turn off mechanism available turn the shortcut off remap mechanism available remap the shortcut include one more non-printable keyboard keys e.g. ctrl alt and active only focus the keyboard shortcut for user interface component only active when that component has focus
+for each time limit that set the turn off the user allowed turn off the time limit before encountering adjust the user allowed adjust the time limit before encountering over wide range that least ten times the length the default setting real-time exception the time limit required part real-time event for example auction and alternative the time limit possible essential exception the time limit essential and extending would invalidate the activity hour exception the time limit longer than hours
+moving blinking scrolling for any moving blinking scrolling information that starts automatically lasts more than five seconds and presented parallel with other there mechanism for the user pause stop hide unless the movement blinking scrolling part activity where essential and auto-updating for any auto-updating information that starts automatically and presented parallel with other there mechanism for the user pause stop hide control the frequency the update unless the auto-updating part activity where essential
+pages not contain anything that flashes more than three times any one second period the flash below the general flash and red flash thresholds
+mechanism available bypass blocks that are repeated multiple pages
+pages app screens have titles that page can navigated sequentially and the navigation sequences affect meaning operation focusable components receive focus order that preserves meaning and material featured this portal may reproduced free charge any format media without requiring specific permission
+this subject the material being reproduced accurately and not being used derogatory manner misleading context
+where the material being published issued others the source must prominently acknowledged
+however the permission reproduce this material does not extend any material this site which identified being the copyright the third party
+authorization reproduce such material obtained from the copyright holders concerned
+clearer distinction between iit jodhpur-owned and third-party
+emphasis accurate representation and avoiding misuse
+specific guidance proper attribution including references
+contribution moderation and approval cmap policy the cmap policy iit jodhpur aims maintain high standard academic integrity and quality across all user-contributed ensuring aligns with the educational mission the institution while fostering respectful and inclusive academic discourse
+jpeg png for images and pdf for written submissions
+following this policy provide role-based management system
+this cms helps the team giving role-specific access the administrator panel different users
+admin can create the users assigning him particular role and module which functions particular user are limited
+these users are known coordinators
+these users would appointed the information manager consultation with concern department office section and they would responsible for the overall quality and quantity information the
+policy ensures below mentioned points
+free from offensive discriminatory language
+clear and simple language has been used throughout the
+the language free from spelling and grammatical errors
+there adequate contrast between the text and background color
+alternate text provided for non-text elements e.g
+pages not contain any that flashes more than three times second
+coordinators from various department office section will provide update the information bilingual hindi and english which will verified hindi office per requested
+for various requirements the portals developed erp section the institute will linked with
+the information the relevant office technical team will given portal regarding any queries regarding portal
+archival mechanism place ensure that all outdated announcements are removed from the moved archive
+this will help the team ensuring that the expired contents are removed from the main
+the archival system available the will transfer the expired the archives section soon reaches the expiry date
+the information manager and the assigned personnel coordinators will have the responsibility for periodically reviewing the the respect their respective domains department offices centers etc
+and keeping the information date
+many places iit jodhpur you shall find other websites portals
+these have been placed for your convenience
+iit jodhpur not responsible for the contents the linked websites and does not necessarily endorse the views expressed them
+can not guarantee that these will work all the time and have control over the availability linked destinations
+iit jodhpur other websites portals not object you linking directly the information that hosted this site and prior permission required for the same
+also not permit our pages loaded into frames your site
+the pages belonging iit jodhpur must load into newly opened browser window the user
+per requirement there are various will present which developed erp division institute
+the information relevant office technical team will given portal regarding any queries regarding portal
+this does not automatically capture any specific personal information from you like name phone number e-mail address that allows identify you individually
+not sell share any personally identifiable information volunteered the site any third party public private
+any information provided this will protected from loss misuse unauthorized access disclosure alteration destruction
+gather certain information the user such internet protocol addresses domain name browser type operating system the date and time the visit and the pages visited
+make attempt link these addresses with the identity individuals visiting our site unless attempt damage the site has been detected
+this intended provide information our academic programs research activities campus life and other initiatives
+while make every effort ensure the accuracy and timeliness the information contained important understand the limitations outlined below
+information sources the this including news announcements and regulations derived from various sources within iit jodhpur
+however this not official legal document and should not relied upon
+diligently strive keep the information accurate and date
+however errors outdated information may inadvertently occur
+encourage you verify any critical information checking with the relevant department authority iit jodhpur consulting other reliable sources
+the information this for general informational purposes only and not intended substitute for professional advice
+for matters related academics admissions legal issues any other specific concerns seek guidance from qualified professionals
+iit jodhpur assumes responsibility for any expenses losses damages arising from the use this including indirect consequential damages data loss service interruptions
+this applies even are notified the possibility these damages
+accessing and using this you acknowledge and agree bound these terms and conditions
+you not agree these terms not use this
+these terms and conditions are governed and construed accordance with the laws india
+any dispute arising out relating these terms and conditions shall subject the exclusive jurisdiction the courts india
+iit jodhpur reserves the right modify these terms and conditions any time without prior notice
+your continued use this following any such modification constitutes your agreement the revised terms and conditions
+all this including text images videos and logos the property iit jodhpur its licensors and protected copyright and other intellectual property laws
+unauthorized use this strictly prohibited
+this may contain external websites that are not operated iit jodhpur
+have control over the these websites and are not responsible for their practices
+your use these external websites your own risk
+refer our privacy policy for information how collect use and protect your personal information
+using this you agree these disclaimers and terms use
+you have any questions concerns
+under this the monitored periodically address and fix the quality and compatibility issues around the following parameters functionality all modules the are tested for their functionality for their smooth working
+performance all important pages the are tested for the download time
+broken the thoroughly reviewed rule out the presence any broken errors
+the hosting service provider iit jodhpur possesses state-of-the-art multi-tier security infrastructure which includes devices such application firewall waf intrusion prevention systems and endpoint protection that has been implemented the hosting system
+increasing complexity data access due multiplicity platforms leads multiple leakage scenarios while data being created accessed and utilized
+network server system endpoints application physical environments and communication are involved the execution data transaction .these elements contribute the security posture data
+value associated with data collected organization increasing phenomenally attracting the attention adversaries and attackers
+security threats are becoming more organized and targeted reaping immense benefits out data compromises .this has led the increasing concentration these threats the data layer
+maintain appropriate security measures protect your personal information from unauthorized access alteration disclosure
+utilize secure servers and encryption protocols safeguard your data
+regularly review and update our security practices adapt evolving threats
+maintain proper data classification sharing secret top secret document permitted are also maintaining network segmentation reduce the attack surface
+follow the gigw guidelines for common structure download section and archival page
+accessibility guidelines accordance with gigw
+n.h. jodhpur india managing service matters related non-teaching staff
+administrative manpower hiring for the project
+the office functions with the aim ensuring transparency the process efficiency accountability and excellence
+working closely with different offices sections the office aims deliver high-quality and timely services
+also frames and implements policies foster responsive culture support institutional goals education development and the well-being the campus community
+prof. shree prakash tiwari assumed the office the first dean administration doad iit jodhpur june
+doad position was created part administrative reforms for efficient functioning
+n.h. jodhpur india office executive education iit jodhpur welcome the office executive education transformative odyssey for visionary trailblazers transcending conventional academia our programs foster deep-rooted professional synergies
+enrolees become part illustrious nexus industry stalwarts visionaries and policymakers paving the way for transformative collaborations and unparalleled career avenues
+convene confluence professionals hailing from myriad sectors regions and disciplines catalysing rich tapestry intellectual exchange
+this cultivated diversity fortifies leadership prowess augments cross-sector problem-solving and equips participants adeptly navigate the labyrinth contemporary global challenges
+make iit jodhpur leading indian institute offering world-class executive education for working professionals and other aspirants
+provide well curated programmes line with industry requirements
+provide opportunity learners via both offline and online modes
+develop partnership with online edu service providers the best the business
+provide up-to-date insights and knowledge participants
+gain access ongoing and upcoming industry practices
+industry connect and participate industry meet
+executive programmes structure glance executive m.tech programs credits credit hours
+the senate the institute has formulated set guidelines and rules ensure high standard performance well for smooth functioning the academic programmes
+within this broad set guidelines subject the approval the senate different programmes can include additional academic requirements deemed necessary for that programme
+these academic programmes are continuously monitored the senate and make appropriate modifications improvements and when necessary
+n.h. jodhpur india anti sexual harassment policy iit jodhpur iit jodhpur constituted internal complaints committee vide notification no.iitj admin dated november accordance with the provisions contained sexual harassment women workplace prevention prohibition and redressal act
+the terms reference the committee shall follows organise regular awareness programs the institute regarding sexual harassment for various stakeholders the institute particularly women recommend the institute from time time measures that should taken deter sexual harassment and acts that affect dignity all persons the campus deal with such other matters and issues may considered connected with sexual harassment anyone affecting their dignity and advice the institute from time time matters sexual harassment and also for upholding the dignity everyone attached with the institute
+n.h. jodhpur india admission postgraduate programs iit jodhpur welcome admission post graduate programs doctor philosophy programs core sciences school artificial intelligence data science saide center for emerging technologies for sustainable development cetsd center for mathematical and computational economics cmce center for internet things iot applications rishabh center for research and innovation clean energy center for technology foresight and policy ctfp information related admission into these programs posted regularly
+faculty members indian institute technology jodhpur iit jodhpur the institute has appointed faculty members with background different disciplines
+they are organised through the following academic departments schools idrps and centers school artificial intelligence data science saide center for education technology for education cete center for technology foresight and policys ctfp center for emerging technologies for sustainable development cetsd n.h. jodhpur india people computer science engineering iit jodhpur phd
+indian institute technology delhi computer vision machine learning deep learning biometrics trusted machine learning pattern recognition biometrics forensics trusted computer vision human digitization and terrain modelling geometry processing graph spectral analysis applied for cogsci robotics gis ph.d indian institute technology patna vehicular ad-hoc networks vanets systems artificial intelligence urban intelligence distributed deep learning cryptography and blockchain security phd
+indian institute technology delhi machine learning medical image analysis biomedical circuits and systems polarization imaging phd
+international institute information technology hyderabad high performance computing computer architecture data analytics phd
+dayalbagh educational institute deemed university parameterized complexity and algorithms kernelization computational social choice theory graph algorithms phd
+indian institute technology guwahati wireless sensor and mobile hoc networks distributed systems ubiquitous computing edge computing and iot phd
+indian institute technology kanpur software architecture data analytics iot smart healthcare phd
+international institute information technology hyderabad phd
+international institute information technology hyderabad computer vision deep learning knowledge graph multimodal machine learning synthesis and analysis medical images deep learning computer vision computer vision edge visualization the ohio state university columbus usa automated formal verification system security and privacy trusted execution environment cryptography and protocol design phd
+indian institute technology bombay distributed systems blockchain payment channel network system architecture phd
+indian institute technology guwahati computer architecture near-memory processing hardware designing machine learning accelerators phd
+indian institute technology kanpur few-shot learning zero-shot learning incremental learning deep learning computer vision machine learning phd
+calcutta university indian statistical institute embodied cognitive architectures artificial general intelligence computing with words natural language understanding network systems for scale self-optimizing and resilient networks network softwarization and management performance modelling ph.d. indian institute technology patna blockchain and off-chain technologies payment channel networks cybersecurity and privacy applied cryptography zero-knowledge proofs decentralized secure approximation algorithms computational geometry parameterized complexity graph algorithms phd
+indian institute technology kanpur complexity theory graph algorithms theoretical computer science n.h. jodhpur india ph.d. indian institute science bangalore ph.d. indian institute technology madras ph.d. indian institute technology kanpur theoretical and computational chemistry chemical reaction dynamics ph.d. indian institute science bangalore catalysis for energy and stereocontrol feedstock chemistry fuel and lubricants energy storage and water treament technology ph.d. indian institute technology madras solution and solid state nmr and nqr spectroscopy ph.d. indian association for the cultivation science experimental physical chemistry fluorescence spectroscopy and imaging biophysical chemistry ph.d. indian institute technology kanpur ph.d. indian institute technology kanpur main-group organometallic chemistry coordination polymers inorganic-organic hybrid materials and metal phosphonate and phosphate chemistry ph.d. indian institute technology kanpur synthesis natural products medicinally active compounds method development lewis acid catalysis organocatalysis organometallic catalysis photoinduced synthetic transformations electro-organic synthesis radical chemistry c-h functionalizations transition metal catalysis medicinal chemistry chemical biology organic synthesis quantitative reporters cell and organism imaging organelle biology ph.d indian institute technology kanpur theoretical physical chemistry and computational biophysics ph.d. indian institute science education and research mohali functional organic materials design and synthesis supramolecular chemistry physical organic chemistry ph.d. indian institute technology kanpur organometallic and coordination chemistry rare earth elements and their applications functional molecular materials photo catalysis and small molecule activation
+tata institute fundamental research mumbai spectroscopy molecular self-assemblies photophysics and photochemistry ph.d. national institute science education and research niser bhubaneswar research interests transition metal catalysis n-heterocyclic carbene chemistry and organic synthesis ph.d. indian association for the cultivation science nanomaterials nir-quantum dots spectroscopy surface chemistry shape control photo-catalysis photo-voltaics cell-imaging ph.d indian institute technology kanpur synthetic materials chemistry hybrid porous frameworks mofs cofs ph.d. csir -national chemical laboratory ncl pune maharashtra target-oriented organic synthesis multispin molecular architectures spin-active organic materials two-dimensional polymers
+n.h. jodhpur india cellular and molecular neuroscience cell cycle regulation and cancer phd
+indian institute technology delhi biological science bio-engineering renewable bioenergy bioremediation phd
+indian institute science bangalore genomics human molecular genetics functional genomics alu repeats ayurgenomics genetics rare diseases phd
+indian institute technology kanpur chemical neurobiology chemical biology and cancer biology phd cell and molecular physiology university north carolina chapel hill usa cell and molecular physiology immunology and neuroscience
+indian institute technology kharagpur tissue engineering regenerative medicine biomaterials theranostic systems bio microfluidic phd
+indian institute science education and research mohali amyloids biofilms neurodegeneration molecular biophysics microbiology statistical genetics deep learning big data analytics nanobiotechnology biomaterials drug delivery theranostics photomedicine molecular microbiology host-microbe interaction genomics and metagenomics phd
+indian institute technology kharagpur structural biology enzyme chemistry protein engineering ph.d indian institute technology guwahati plant functional genomics biotechnology population genetics abiotic stress tolerance ph.d university bonn germany max planck institute plant breeding research cologne germany glycobiology plant-pathogen interactions fungal pathogens fungal effector biology carbohydrate-active enzymes plant genetics and chemical biology ph.d sanjay gandhi postgraduate institute medical sciences principles protein robustness mutation functional role protein quaternary structure mutation and disease prediction disease mutations identifying structural determinants inter-subunit communication allostery n.h. jodhpur india people civil and infrastructure engineering iit jodhpur ph.d indian institute technology roorkee water resources groundwater flow and contaminant transport modeling one health agriculture dynamic plant uptake and parameter estimation ph.d. environmental engineering indian institute technology kanpur emission sources characterization and secondary aerosol formation potential real-time aerosol measurements using mass spectrometery techniques source apportionment techniques physical chemical and hygroscopic properties atmospheric aerosols and cloud condensation nuclei ccn activity phd
+indian institute technology madras traffic flow theory macroscopic and microscopic modelling traffic flow connected and autonomous vehicles dynamic traffic assignment environmental engineering colloid filtration contaminant fate and transport water treatment applications and implications nanotechnology phd
+indian institute technology delhi phd
+indian institute technology roorkee traffic engineering human factors driving behaviour safety its and transit accessibility ph.d
+structural engineering indian institute technology guwahati structural engineering rcc design steel structures and pre-engineered buildings reliability analysis and design uncertainty quantification stochastic modelling and mechanics composite materials vibration control and structural health monitoring ph.d. environmental engineering indian institute technology madras atmospheric chemistry air pollution climate change impact crops and human health phd indian institute technology madras chennai tamil nadu quantitative sustainability assessment life cycle assessment alternative construction methods low carbon construction phd
+indian institute technology roorkee pavement materials pavement analysis pavement design sustainable pavement materials dual-badged phd
+indian institute technology bombay and monash university rock mechanics engineering geology energy geomechanics landslide
+indian institute technology kharagpur effect changing climate hydrological extremes climate change mitigation strategies remote sensing application hydrology phd
+indian institute technology roorkee water and wastewater treatment monitoring and removal emerging contaminants bioremediation biotransformation trace organic pollutants risk assessment for water reuse phd
+indian institute technology gandhinagar computational mechanics structural fire engineering application structural engineering building information modelling bim ph.d. geotechnical engineering indian institute technology guwahati soil dynamics seismic soil liquefaction seismic soil structure interaction monopile foundations sand dune dynamics computational fluid dynamics sustainable geotechnics phd
+indian institute science bangalore computational mechanics constitutive modelling smart materials amorphous materials phd
+indian institute technology gandhinagar surface hydrology hydroclimatic extremes hydrologic modeling natural and anthropogenic climate impact climate variability and climate change water resources phd geotechnical engineering city university hong kong multiscale mechanics granular materials with emphasis experimental micromechanics discrete element modelling laboratory validation particle-scale simulations and tribological behavior geomaterials with applications geotechnical and geological engineering
+indian institute science bengaluru metamaterials wave propagation computational mechanics sandwich composites phd
+indian institute technology delhi material characterization cement chemistry concrete technology durability and repair structures ph.d indian institute technology kanpur pavement functional evaluation aggregate shape characterization phd
+indian institute technology guwahati steel structure testing and design high-strength steel tubular and thin-walled structures concrete-filled steel tubes fire-resistant structural design steel corrosion and retrofitting sustainable infrastructure
+carbon capture utilization and storage ccus waste valorization nanomaterials cement-based materials n.h. jodhpur india
+indian institute technology jodhpur iit jodhpur indian institute technology jodhpur was established foster technology education and research india
+the institute committed technological thought and action benefit the economic development india
+scholarship teaching and learning scholarship research and creative accomplishments and relevance industry are three driving forces for iit jodhpur
+imaging atomic-scale magnetism with energy-filtered differential phase contrast method structure and exfoliation mechanism two-dimensional boron nanosheets materials for potable water application basic nano architectonics and recent progresses mba admission cat cut-off for the personal interview extension notice for the post registrar advt
+advertisement for the post registrar tenure deputation iit jodhpur extension application deadline for empanelment advocate law firm iit jodhpur dr. saakshi dhanekar associate professor department electrical engineering iit jodhpur published manuscript the chemical engineering journal impact factor congratulations sandip murarka for receiving the crsi bronze medal congratulations sandip murarka his appointment associate editor rsc advances prestigious journal published the royal society chemistry rsc extension application deadline for empanelment advocate law firm iit jodhpur list selected candidates for phd semester-ii list shortlisted candidates for phd semester-ii december hands-on workshop recent trends generative models and their applications skill development program matlab simulink and software-defined radio sdr -based student life iit jodhpur vibrant and enriching offering perfect blend academic learning and extracurricular activities
+with focus holistic development the institute provides numerous opportunities for students explore their interests and talents beyond the classroom
+the institute also emphasizes the importance community service and social responsibility encouraging students engage various outreach programs and initiatives that benefit society
+discover more student life iitj n.h. jodhpur india page
+artificial intelligence things aiot fab facility iit jodhpur welcome the artificial intelligence things aiot fab facility artificial intelligence things aiot new technology vertical that has leveraged the convergence artificial intelligence the internet things iot along with mobile communication technologies and has led massive growth the intelligent devices that are connected together solve problems collaboratively
+artificial intelligence things aiot initiative iit jodhpur aims create facilities for end-to-end design development prototyping and delivery aiot systems for start-ups msmes and end-user industries catering applications industry
+agriculture healthcare infrastructure energy environment and water management
+two important facilities are created for the development aiot technologies faculty and students iit jodhpur with participation industry and other academic partners the fab equipped with set instruments for the development characterization sensors various kinds that are the foundation iot ecosystem providing devices with the ability collect data
+the fab facility undergoing further updates with the addition new instruments
+the aiot fab also focuses the development new sensing materials and targets applications based photonics biotechnology and solar cells
+also envisions developing flexible sensors that can used for making wearable devices along with other inertial sensors utilising mems technology
+nationally leading hub for innovation research and education advanced semiconductor fabrication smart sensor systems and intelligent computing
+the aiot fab facility envisions enabling the next generation intelligent connected technologies aspire drive transformative impact through including gas sensors biosensors and neuromorphic devices
+materials science electronics and iot our long-term goal catalyze self-reliant semiconductor and sensor ecosystem india aligned with national missions such the aiot fab artificial intelligence things fabrication facility part the aiot innovation hub iit jodhpur
+state-of-the-art facility for developing fabricating and deploying advanced aiot systems
+equipped with tools for creating mems sensors associated electronics and other intelligent systems
+provides ecosystem for faculty students and industry partners co-create aiot technologies and products
+n.h. jodhpur india message from chairperson undergratuate commitee engineering applications generally require multidisciplinary knowledge spanning across various disciplines engineering and sciences
+knowledge humanities along with engineering and sciences are also finding important applications
+engineering sciences unique bachelors degree program iit jodhpur which aim impart core knowledge two targeted focus areas science and engineering meet demands emerging industrial and academic requirements
+innovations scientific discoveries and new technologies are the essential foundations the indian institute technology jodhpur
+the institute focuseson building solid and in-depth knowledge the engineering domains and strongly encourages interdisciplinary learning
+the courses offered are defined such that enhances the imagination and creativity the students identify and solve new problems society
+our endeavour build atmosphere for uninhibited ideas.the institute offers b.tech programs computer science engineering electrical engineering engineering sciences artificial intelligence and data science mechanical engineering bioengineering materials engineering chemical engineering and civil and infrastructure engineering.the institute also empowers students allowing them avail specializations minors and elective courses
+engineering science unique branch engineering designed cater the upcoming demand the industry and research training the best students have strong foundation every field along with specialization their topic interest
+our institute one the primary institutes offering engineering science program
+this programme four-year course
+the first two years are devoted topics which believe all engineering undergraduates should study
+the third and fourth years the students have the opportunity study any two complementary disciplines drafting their own course structure
+this fosters multi-disciplinary thinking and integrated application engineering scientific and mathematical principles young students
+the students can specialise minor any field well
+n.h. jodhpur india welcome the health center iit jodhpur the health centre has been started the permanent campus iit jodhpur from june
+iit jodhpur provides round-the-clock health care facilities students faculty staff members and their dependents also other residents and working staff the institute
+presently the following facilities are available the health centre regular visits specialist doctors psychiatrist gynae ologist paediatrician ent medicine orthopaedician nursing officers male female emergency room and daycare room separate male and female wards and isolation rooms acls advanced cardiac life support ambulance and bls basic life support ambulance ayurvedic homeopathic and naturopathic and other consultants visit twice week
+hospital tie-ups and medical support network has established formal agreements with several leading hospitals ensure priority treatment for its students faculty staff and their registered dependents
+plays central role coordinating and supervising the treatment patients admitted these empanelled hospitals
+this ensures continuity care and assistance during hospitalization
+visitors the institute may access basic healthcare services through the health center during their stay campus upon request
+emergency situations medical services are extended non-iit jodhpur community members residing the campus area provide timely first aid and support
+arrangements are routinely made for specialist doctor visits the campus psychiatrist gynaecologist paediatrician ent specialists endocrinologist orthopedic specialist weekly basis
+the health center also organizes various health awareness medical screening vaccination camps and blood donation camps coordination with hospitals and other agencies
+the health center the first point for any medical needs and aims cater provide primary health care the students staff faculties and their dependent the campus
+the following institute medical officers are available campus rotating shifts ensuring medical coverage for the iitj community these officers are committed addressing the general healthcare needs students staff and faculty any time day
+access sexual and reproductive healthcare sexual and reproductive health services including education and counselling are provided the visiting gynaecologists and medical officers
+these services are essential supporting the overall well-being and awareness the campus community
+available daily except sundays from specialist doctors from various disciplines visit the weekly including prior information regarding specialist visits communicated via official notifications
+n.h. jodhpur india why pursue career iit jodhpur indian institute technology jodhpur iit jodhpur why pursue career iit jodhpur there are many reasons choose iit jodhpur build career
+few salient ones are scholarship through teaching-learning and research-creation drive
+faculty members pursue their own teaching and research interests
+iit jodhpur invested significantly and acquired state the art material characterization sophisticated instrumentation
+iit jodhpur has chosen make select impactful technological contributions the nation
+this umbrella technology development approach involves end-to-end work faculty members staff members and students with backgrounds sciences humanities social sciences and engineering
+the select domains include arid zone technologies solar energy water and smart buildings critical technologies materials components and systems health care technologies diagnostic devices and biological solutions health care and july iit jodhpur launched all new industry immersion b.tech
+program flagship technical educational program that will enable iit jodhpur students and faculty members keep meet the needs technology industry and nation
+blend classroom instructions academia and shop floor experience the industry through immersion inside the technology industry
+learning-by-doing experiential and cooperative learning working live assignments under the tutelage industry professionals and engaging faculty members and students joint projects with industry are some the key features blended b.tech
+this model being actively considered for masters and doctoral programs also
+jodhpur secluded adequately from the burden megapolis metropolitan city and hence offers the much needed quiet focused academic work
+also the city jodhpur itself active tourist city that friendly but quiet
+iit jodhpur working towards state-of-the-art permanent campus located away from the center the city
+city jodhpur not big city
+lakh population sizeable part through military and paramilitary forces the city calm and friendly
+one striking feature the city that there traffic jam any time the day any part the city
+jodhpur well connected air and trains delhi and mumbai and train and major neighboring cities e.g. jaipur udaipur jaisalmer and ahmedabad
+the city jodhpur has number other prominent academic and organizations addition the jai narayan vyas university formerly jodhpur university
+these include all india institute medical sciences jodhpur national institute fashion technology jodhpur dr. sarvepalli radhakrishnan ayurved university jodhpur sardar patel university for police security and criminal justice jodhpur footwear design and development institute jodhpur and jodhpur city lawyers and chartered accountants
+especially with the high court the state located the city jodhpur has ample professional opportunities for spouses with backgrounds these subjects
+some things for our new faculty members provide transit accommodation immediately arrival telephone bills
+per month medical expenses self and dependents education allowance for first two children class and relocation expenses
+lakhs from any place india abroad research initiation grant within the initial period joining
+lakhs for faculty members sciences and engineering and
+lakhs those humanities and social sciences and cumulative professional development allowance
+lakhs once every years contribute towards new pension scheme government india reward per month for three years for insa young scientist and inae young engineer awardees and for pdf version this section
+n.h. jodhpur india welcome the office director the director provides visionary leadership setting strategic priorities and fostering culture continuous improvement and academic rigor
+our office oversees the implementation policies strategic planning and resource allocation ensure that iit jodhpur remains the forefront technological and scientific advancement
+work closely with faculty staff students and external stakeholders promote collaborative and inclusive environment
+key initiatives include advancing interdisciplinary research expanding global partnerships and enhancing the overall student experience through comprehensive support services and state-of-the-art facilities
+our commitment excellence reflected our continuous efforts attract and retain outstanding talent provide cutting-edge infrastructure and cultivate vibrant intellectual community
+has developed laser-fired hydrogen and cng engines automotive sizes and developed the first electronic fuel injection system equipped with locomotive engine for indian railways
+currently prof. agarwal developing methanol and dme-fuelled engines vehicles for the automotive agricultural sectors
+techscape the science technology and education journal iit jodhpur periodical publication iit jodhpur english language
+the objective the journal facilitate the dissemination our work the larger public
+the journal released thrice academic year with one issue commemorate institute foundation day and one issue commemorate the annual convocation whenever these events may held
+the digital edition this journal hosted the aim techscape chronicle the ongoing research activities the institute the campus news and highlights opinion pieces recent developments science technology and education besides featuring invited contributions from luminaries and alumni various fields
+features the latest developments research and pedagogy iit jodhpur views and commentaries science and technology the world large and having connection with the institute in-focus features and research snippets outreach and campus highlights
+has articles for serious readers understandable without specialized knowledge
+the curated general interest particular the iit jodhpur community and all stakeholders large
+techscape the science technology and education journal indian institute technology jodhpur jodhpur indian institute technology jodhpur jodhpur the institution publication committee invites articles from faculty members and their phd students for its three issues april august and december every year
+the for articles remains open throughout the year and submitted entries are considered for the upcoming issue
+read the editorial policy and author guidelines carefully before submitting your article
+n.h. jodhpur india information for authors techscape iit jodhpur techscape shares the research development pedagogy campus news highlights and other innovative initiatives the institute with science technology readers researchers industry academia and policy planners across the country
+printed versions techscape are also shared with pmo secretaries goi gor and many the premier institutions and laboratories across the country for wider visibility
+the institution publication committee invites articles from the faculty members and their phd students for its three issues april august and december every year
+the for articles remains open through year and submitted entries are considered for the upcoming issue
+submit your articles spanning words typed book antiqua single line spacing along with high-resolution images via the online submission form
+read the editorial policy and author guidelines carefully before submission your article
+the bioscope section techscape features photos and videos science and technology activities from the campus along with people and flora fauna
+this also includes mentions recently filed patents national international-level achievements and major institute events
+you wish submit photo video campus flora fauna any science technology activity upload this form techscape bioscope submissions
+you just wish submit mention patent achievement share relevant details the text field the form along with photo available and will create the slide for your entry
+editorial policy for techscape the science technology and education journal iit jodhpur the following the policy for techscape the science technology and education journal iit jodhpur techscape the science technology and education journal iit jodhpur will feature latest developments research and pedagogy iit jodhpur views and commentaries science and technology the world large and having connection with the institute in-focus features and research snippets outreach and campus highlights
+will have articles for serious readers understandable without specialized knowledge
+the will curated general interest particular the iit jodhpur community and all stakeholders large
+the the journal will english
+the major sections and sequence which the contents techscape will organized below
+editorial section written the publication committee that introduces the issue and all the articles particular issue and gives the readers sense what expect
+news views latest stories from iitj terms initiatives new programs departments schools achievements and recognition terms awards research patents etc
+opinions and commentaries latest developments the fields science technology and education will also part this section
+research snippets short features describing research initiatives iit jodhpur and their expected outcomes
+scientific social connect stories technologies initiatives from iit jodhpur that have directly impacted the masses and are transforming society innovation gallery recent research developments that result high-impact technology transfer
+iit jodhpur bioscope photos and videos science and technology activities from the campus along with people and flora fauna
+the journal will released thrice academic year with one issue commemorate institute foundation day and one issue commemorate the annual convocation whenever these events may held
+the format and design adopted for the foundation day issue techscape august will followed for further issues
+initial copies the articles would sent members the institute publication committee for copyediting and review
+after review the articles will compiled into final copy and sent the director for inputs and approval
+the design and layout the journal will implemented after the director approves the final copy the selection articles for publication techscape the science technology and education journal iit jodhpur shall the prerogative the director iit jodhpur and the institute publication committee per requirements arising from time time the institute publication committee shall discuss and propose revisions the existing policy
+contributors techscape may from iit jodhpur from other reputed educational research and industrial organizations india and across the world
+contributors outside iit jodhpur may submit entries via invitation only techscape publishes original contributions that have not been published being considered for publications elsewhere the director iit jodhpur and the institute publication committee ipc their editorial discretion reserves the right accept reject articles submitted for publication techscape
+the institute publication committee ipc under its review process may suggest revisions related the title subheadings figures pictures photos images graphics and etc
+the director and the committee also reserve the right slot article specific section issue the journal deemed appropriate copyright will retained the author and the institution that the author affiliated
+the institute publication committee has objection authors republishing their articles other publications
+however the republished article must mention prominently that version the article was first published techscape the science technology and education journal iit jodhpur
+instructions for use any photographs schematics infographics
+the authors need ensure that they have the ownership necessary permissions for the images graphics used
+the graphics must have minimum resolution dpi
+submit your entry for iitj bioscope submit your original campus photos videos n.h. jodhpur india send your inputs n.h. jodhpur india your browser does not support the video tag
+few months infinity ago the steady onward movement our lives halted
+the world came standstill navigated challenge unprecedented scale the form pandemic
+people everywhere stayed our public spaces became empty and deserted
+much has already been written all this
+the new national education policy approved the cabinet last wednesday landmark envisioning future the indian education
+this step more significant given the fact that current policies were framed years ago and the world has substantially changed since then
+the present policy with different outlook towards all levels and aspects education entails significant departure from the past
+undergraduate programmes iitj curriculum for global engineer interdisciplinary research platform idrp smart healthcare interdisciplinary programs digital humanities research and academic programmes school management and entrepreneurship and mba tech programme ihub drishti tih and iit jodhpur builds opportunities for innovation incubation entrepreneurship research center duchenne muscular dystrophy dmd iit jodhpur team bags gyti award research and development indian institute technology jodhpur the novel coronavirus sars-cov- has been source problem from the time first appeared the wuhan district china spreading its vicious cycle infections and claiming lives
+the age quantum information and computation what lies ahead
+atul kumar subhashish banerjee and narayanan with the limitation classical mechanics explain phenomena such black-body radiation photoelectric effect emission spectra atoms and structure atoms rajasthani clay solutions air and water pollution developing autopilot system for autonomous aerial vehicle prodyut chakraborty narayanan hardikkumar kothodia and shobhana singh emerging technologies and social impact rural areas pradip tewari and anand krishnan plappally rural largely disadvantaged terms access healthcare energy clean water for drinking and agriculture
+the government india and the state government covid- virus has spread rapidly throughout the world bringing epidemic-like situation
+given the lack efficacious vaccine and also dangerous shortage personal protective equipment
+your browser does not support the video tag
+your browser does not support the video tag
+your browser does not support the video tag
+rajasthani clay solutions air and water pollution the exhaust generated the internal combustion major cause for the creation pollutants such carbon monoxide nitrogen dioxide particle pollution and sulfur dioxide
+the environment protection agency usa epa implemented the clean air act define air quality standards
+maintain these standards and curb air pollution the epa mandated the use catalytic converters vehicles
+catalytic converters are part automobile exhaust systems and oxidize reduce toxic gases such nitrogen oxides carbon monoxide and soot into less hazardous gases such carbon dioxide water vapor and nitrogen
+typically catalytic converter honeycomb-like structure containing gram levels precious metals such platinum rhodium and palladium and are therefore expensive
+metal leaching and poor performance over time have also been serious issues with conventional catalytic converters
+since conventional catalytic converters normally work best high temperatures they also release toxic pollutants until the vehicle warms
+while engines that work low temperatures have been designed and developed designing low-cost low-temperature catalytic convertor has led resurgence active research this area
+the sustainable materials and catalysis group iit jodhpur has conducted research clay-based heterogeneous catalysts potential alternate technological solutions for various challenging problems the energy and environment domain
+the group attempted address the problems associated with the conventional catalytic converter such decline function over time metal leaching and high-temperature stability
+with time the palladium particles spread over cerium undergo surface oxidation and decompose into small particles partly due the high-temperature oxidation process
+therefore reduction operating temperature replacement palladium and cerium with non-noble metals and re-design the converter prevent metal deactivation were necessary interventions
+clay has inherent properties such large surface area broken edge bonds potential for ion exchange increases the adsorption gases
+the group has engineered clay containing simple non-noble metals like iron nickel and cobalt well hafnia
+the fe-ni-co cooperative nano-particles work isolated nanospheres single-site catalyst while the hafnia-rajasthani clay function oxygen reservoir with controlled supply
+the catalytic performance the developed clay-based device was found better than the conventional catalytic converter even high temperatures over several cycles
+further testing and prototype development are currently progress
+devika laishram ph.d. student the department chemistry played major role the development the device
+currently the sustainable materials and catalysis group iit jodhpur working prototype modify this technology provide clean water remote areas
+the studies leading the development this technology were performed team including vineet soni toran roy suman dhara ganpat choudhary and pragati sharma
+developing autopilot system for autonomous aerial vehicle the development unmanned aerial vehicles has been highly active area research the recent decade
+these aerial vehicles require proper control strategies for stable flight make the vehicle perform the required task the real outdoor environment
+all over the world several organizations educational institutions and individuals are working various aspects development and application this technology real life scenarios
+development autopilot system one the main challenges the realization reliable vehicle
+india there are many companies startups that use the procured foreign technology particularly with regards the autopilot system make their vehicle fly autonomous mode
+the design the autopilot system critical and challenging which depends the dynamic behavior the vehicle important for develop system indigenously that have maximum control and information regarding the reliability and working mechanism the autopilot system
+this will allow modify various modules and algorithms the system achieve the specified task
+achieve the goal the focus our study the design and development complete autopilot system including selection sensors their integration data processing control algorithm for attitude and navigation and communication ground station
+the developed autopilot system has been tested on-board quadcopter flying outdoor environment
+the results the flight test clearly show that the indigenous autopilot system satisfies the autonomous control and way-point navigation for short range flights due limitation the range wireless communication
+the design procedure and the control algorithm developed this study can now implemented and tested various flying vehicles with vtol capabilities including mini helicopters
+the control architecture quality attitude control achieved and the quadcopter with autopilot are shown the figures below
+prodyut chakraborty narayanan hardikkumar kothodia and shobhana singh solar thermal systems have always held cornerstone position renewable energy applications and the share market potential
+the photovoltaic route tap solar energy fraught with heavy metal pollution which impacts the solar panel life and efficiency for process heating cooling applications
+solar thermal technologies the contrary are environment friendly and efficient for wide range applications
+order overcome the barriers the commercialization solar energy based technologies iit jodhpur focuses cutting-edge research solar thermal systems
+the research encompasses not only improving the efficiency solar thermal systems both standalone and integrated but also train engineers this field for future advancements
+interdisciplinary team faculty members and research scholars are working variety solar thermal systems and technologies including concentrated solar power csp systems the parabolic dish concentrator solar panels central receiver thermal energy storage solar dryer solar cooker name few
+some the key projects that are on-going iit jodhpur the field solar thermal are energy efficient and economic solar dryer dryer scheffler-dish based anytime solar cooker sasc for small scale indoor community cooking capable cooking after sunset novel receiver design central solar heliostat-based tower systems estimation and optimization heliostat field using ray tracing approach testing absorptivity and emissivity the solar thermal paints and coatings superhydrophobic self-cleaning for solar panel applications snap shot ray traced heliostat field with receiver kept the center
+flux contour the solar central tower receiver
+experimental set-up testing emissivity solar thermal paints
+ihub drishti tih and trusted vision for secure and better living the government india initiated the national mission interdisciplinary cyber-physical systems nm-icps program
+under this program the union cabinet through department science and technology dst has launched several technology and innovation hubs tihs across the country focusing different areas cyber-physical systems such artificial intelligence computer vision iot data science security and many more well sectors related health agriculture water transportations finance etcetera
+through competitive process indian institute technology jodhpur identified host the tih computer vision and augmented and virtual reality and arvr
+the tih iit jodhpur named ihub drishti and will focus advancing the research outcomes core problems related and arvr augment imaging with additional multimodal sources input such haptics language and iot advance state-of-the-art the domain areas iii create technology solutions for socially relevant and industry-facing problems support and nurture start-up ecosystems stimulate skilling and reskilling educational programs and advise governments for appropriate policy-related matters the domain and arvr
+the proposed tih will focus the core research areas seeing and sensing dependability iii real-time computer vision systems and data collection curation and annotation for developing technologies the following applications areas computer vision for better living healthcare and biosphere and for industry
+ihub drishti section company hosted the premises iit jodhpur
+the hub steered the hub governing board and the director the tih will host teams faculty members research scholars developers and scientists who will work towards developing the technologies
+further four different kinds partners are identified research collaborators from national and international institutions domain expert partner institutions iii hub and spoke model mentor-mentee based partner institutions and research labs and industry including startups
+the tih envisions creating ecosystem and around the thematic areas and building collaborations with other tihs foster the overall growth and development cps technologies
+the facility would include mix office and laboratory spaces with state-of-the-art infrastructure facilities that will cater the collaborating institutions
+the tih will also build network researchers and developers both externally hired and from the student body such that the next years ihub drishti becomes the main hub technologies related computer vision virtual and augmented reality the entire country
+the proposed tih will initially focus fundamental research developing intellectual properties and building prototypes trl
+based the technologies generated these ips will converted into products and then marketed association with startups industry and its own team executives
+the experts through ihub drishti will also provide consulting services other companies and government institutions
+envisioned that ihub drishti will self-sustaining the end five years with continuous growth research technology and product portfolio
+department computer science and engineering interdisciplinary programs digital humanities research and academic programmes the premise idrp-dh iit jodhpur two aspects digital humanities interdisciplinary and therefore idrp-dh focuses integrating knowledge and methods from different disciplines using real synthesis approaches and the digital humanities platform investigates the unique relationship that technology has with the humanities social sciences and similar other areas
+specifically the platform examines questions that primarily arise out the humanities social sciences and allied disciplines and those that necessitates answering with the use technology and also questions humanities and social sciences that are enabled because the presence technology
+this course opens much larger discussion the evolving nature technology society symbiotic one that the idrp-dh also actively explores
+the research focus and pedagogy digital humanities iit jodhpur emphasize many the emerging and related epistemological questions knowledge production generating digital data from material objects and rethinking existing processes knowledge production
+some key extramurally funded research projects this interdisciplinary platform include the indian heritage digital space project the icps funded the dst the archiving project cine-politics funded sparc government india and the crafts project handicrafts and handloom which also envisions setting crafts lab the common facilities centre cfc for technology intervention part the jodhpur city knowledge and innovation cluster project the government india
+pedagogically idrp-dh places the institute the frontline organized teaching programs digital humanities the country
+the digital humanities started and the m.sc
+program digital humanities starting from the upcoming academic year
+the doctoral program offers unique opportunities redraw conventional disciplinary boundaries among the humanities the social sciences the arts technology and engineering and the natural sciences route training students learn balanced mix qualitative and quantitative approaches understanding digital humanities
+doctoral students have the opportunity hone their skills through internship opportunities with various reputed organizations across the country such the national centre for biological sciences ncbs and the french institute pondicherry
+the first its kind india and has been tailored provide critical insights into the key parameters that are continually influencing and impacting the amalgamation diverse disciplines that comprise digital humanities especially digital technologies with humanities that constantly re-engineer emerging societal structures and behavior
+some the major thrust areas the m.sc
+program are archiving cultural heritage and digital preservation data analytics for social sciences data journalism and digital marketing
+program has been conceptualized through intensive curriculum development workshop conducted september with experts across the fields and has attracted significant accolades from the digital humanities fraternity nationally
+faculty members affiliated with idrp- are from various departments humanities and social sciences computer science and engineering and mathematics name few
+addition idrp-dh enjoys the advisement senior faculty members from other esteemed institutes the country such iit delhi iit indore iit kharagpur iim indore and isi kolkata and other senior officials such from the ministry culture government india
+the interdisciplinary faculty idrp-dh has been instrumental organizing various international workshops digital humanities such the ieee bigmm conference participate national and international digital humanities conferences such the digital humanities conference the alliance digital humanities organizations and other national and global events such the international heritage symposium and exhibition
+enhance collaborative workflows idrp-dh actively involves academics and resource people from other institutes and universities across the country and internationally
+for further information digital humanities iit jodhpur current projects events and activities visit the and follow our social media handles department humanities and social sciences undergraduate programmes iitj curriculum for global engineer indian institute technology jodhpur committed educational excellence through strong student-focused educational experience and provide quality education with the contemporary and highly professional curricula
+order achieve this objective iit jodhpur has undergone thorough curriculum change the year and has come with new curriculum
+this article highlights philosophy ingrained the new curriculum and some its salient features
+the societal challenges the century are profound and wide-ranging
+basic needs such energy food and water housing mobility and health will become even more acute the world population exceeds billion
+the demands for sustainable development will require redefined and innovative engineering talent and leadership
+there has been emergence connected competitive and entrepreneurial global economy which successful engineers increasingly need technical competency and professional skills that differ from what worked the past
+these reasons build clear case for disruptive revision the undergraduate curriculum
+some the attributes expected modern engineers are flexibility understand and manage rapidly evolving technologies ability identify define well solve problems skill for handling out-of-the-box engineering challenges today the creative function engineering expected viewed and understood the broader context the new patterns knowledge creation across disciplines obliterating traditional boundaries between science humanities and social sciences arts and engineering
+iit jodhpur has pursued newer structure programmes addition classical programmes address these opportunities
+the objective the new curriculum define novel instructional paradigm and plan address modern demands professional education outlined above based upon the philosophy outcome-based education
+the curriculum builds four guiding principles outcome-based academics i.e. all students can learn and succeed but maybe not the same day the same way
+each success student breeds more success success must open the opportunity more success
+academic institutions create and nurture the conditions success
+the academic system acknowledges and respects challenging initiatives without fear failure
+unique features the undergraduate curriculum are highlighted follows the curriculum emphasized the fundamentals basic and engineering sciences enable learners have broader multi-disciplinary perspective for the specialisation being pursued
+departmental courses focus fundamental scientific principles behind the technologies
+avenues are created for pursuing co-curricular and extra-curricular creative interests integral component the curricular introducing non-graded courses social connect performing arts and communication skills
+outcome these pursuits student expected improve their capacity imagine and build enthusiasm pursue unknown territories through purely creative ventures
+early design courses are introduced which focus more heavily conceptual design methods and less discipline-specific artefacts
+these courses teach that design open-ended that there are numerous engineering challenges beyond domains traditional disciplines and that students could begin think and work like engineers
+opportunities and challenges continue require engineers literally invent the future developing breakthrough technologies that solve global problems and enhance the quality life
+has been introduced the curriculum minor which gives them solid experience product design and development prototyping technology trends and market analysis
+options department area specialisation and five-year b.tech
+allows students pursue in-depth study the topics interest belonging the programme
+department area specialization engineering innovation has also been introduced with the aim making students industry ready offering five-month practical project jointly with industry organization
+students get real-world experience working for industry organization project that complements their academic experience
+with the rapid change the contours engineering education due emergence miniaturization parallelism smart materials bio-mimetic systems and cognitive systems the role engineering institute not only preparing students their major areas study but also other skills encourage interdisciplinary teams address challenges faced the society
+the emphasis has been laid the development technical skills interdisciplinary areas and upcoming fields introducing various interdisciplinary specializations such cps iot robotics smart healthcare etc
+with evolving patterns knowledge creation across disciplines and obliterating traditional boundaries between science and engineering capability linked double b.tech
+with second degree engineering science introduced pursue newer structures programmes addition classical programmes provide ability apply diverse knowledge and skills flexibly novel situations
+with changing paradigms evaluation and assessment the performance students course evaluated not only thorough exam but also continuous basis which include but are not limited interaction the classroom quizzes assignments tutorials laboratory work term papers and projects
+technology-enabled aids have been assimilated into continuation evaluation integrated component
+the finer granularity grading has been introduced allow for more precise and fairer grading provide more reliable indication student performance and give students better opportunity improve their grades
+throughout the curriculum efforts have been laid down building strong foundation enabling continuous learning inter-disciplinary breadth and design thinking and imbibing creative and critical thinking social responsibility professional ethics and sustainability distinct thematic commitment
+last year iit jodhpur has celebrated years excellence teaching and research
+continuation its mission conducting high quality research onwards the institute has revamped its doctoral programmes more systematic and comprehensive manner with clear vision towards delivering highly trained research manpower and impactful research and translation
+this direction the institute has repositioned its doctoral programmes introducing new and specialized programmes along with new interdisciplinary approach and platform enhancing the rigor the training process for the doctoral candidates and also putting forward deliberate effort towards translation the research output
+the process the institute has started new doctoral programmes chemical engineering civil and infrastructure engineering and management from the areas contemporary global interest well emerging areas
+first its kind the institute launching joint doctoral programme with aiims jodhpur from july
+the doctoral programme medical technologies jointly offered iit jodhpur and aiims jodhpur are uniquely placed wherein one the major objectives produce pool medical technologists the country who shall develop globally competitive medical and healthcare technologies address the current well emerging challenges the future
+this programme has been conceived and designed way not only knit together the relevant key elements medical science and engineering technology but also have desired emphasis translational innovation technology management and entrepreneurship aspects required for realizing the deployable techniques technologies devices and systems medical and healthcare domains
+moreover establish its national and global presence and enrich its competitive research ecosystem the institute also planning offer new joint doctoral programmes
+the institute has augmented the unique mtech-phd dual degree programmes specialized areas well some the thrust areas
+fourteen such mtech-phd programmes are currently being offered iit jodhpur
+this new avenue has efficiently improved the overall quality the doctoral research ecosystem
+towards enhancing the rigor training the doctoral candidates the institute has developed and implemented new set regulations followed during the tenure candidate iit jodhpur
+carefully designed separate academic credit requirements have been set for regular and interdisciplinary doctoral programmes gain required knowledge the area
+further maintain the quality the research work throughout the duration programme the continuation criteria and eligibility for assistantship after each semester well the end the course work has been set annual progress monitoring meeting planned and qualifier requirement including four components with rigorous assessment during comprehensive exam place
+these new set regulations which are effect from have significantly promoted the high standard the doctoral research and will certainly help producing highly-trained research manpower
+during doctoral research the research advancements are generally based the outcome the conventional the prior work reported typically conference proceedings and journal articles
+many times prior work may contain very important and commercially impactful contributions that have been patented
+before starting the research the chosen direction prudent addition the conventional
+among other nuances the iit jodhpur ipr policy which has been delicately drafted and implemented recently every doctoral candidate expected conduct holistic literature covering all forms literature including patent documents and formally submit comprehensive technology landscape her his chosen research work
+this integral part his her research work prior starting the research and has been included part state-of-the-art seminar formally starting the research work
+was therefore thought essential expose all the doctoral candidates basics patent searching and deriving technology-based information from patent documents for the preparation their respective technology landscapes
+addition this compulsory course taken all the doctoral candidates iit jodhpur
+this has enhanced the impact the doctoral research outcome the institute
+moreover iit jodhpur extends all support boost campus and implemented several major schemes last one year
+the office provides one-year fellowship those doctoral candidates whose thesis work aligned projected towards translational output
+this support available even after submission the thesis
+the candidate has present the plan and show the translational component front the duly constituted expert committee
+this scheme has opened new avenue the present research ecosystem the institute
+disruptive nature the platform aimed support the vision creating ecosystem for competitive and cutting-edge research
+iit jodhpur one the pioneering institutes the country currently that offer interdisciplinary doctoral degrees digital humanities space science and technology quantum information and computation robotics and mobility systems science intelligence smart healthcare and internet things and applications
+these interdisciplinary doctoral programmes have emerged multi-disciplinary initiative solve problem which requires integrated approach through fusion knowledge well expertise from multiple fields
+these doctoral programmes offer exclusive opportunities redraw conventional disciplinary boundaries among the basic sciences engineering and humanities and social science
+doctoral students opting for these programmes are contributing towards integrating disciplinary approaches the respective domains with cross-disciplinary theorising and research
+hence these interdisciplinary programmes have repositioned the doctoral programmes the institute and have given edge
+with the unique philosophy adopted and accordingly policies schemes implemented the institute reposition the doctoral programmes associate dean academics post graduate programmes strongly believe that the quality doctoral research well the standard candidates who will eligible for phd degree would significantly enhanced next couple years
+moreover research output terms publications and translations will increase manifolds
+interdisciplinary research platform idrp smart healthcare the smart healthcare idrp aspires create significant scientific and technological advancements the area healthcare bringing together multidisciplinary team scientists working the interface biology chemistry healthcare engineering
+the research intended focus designing and developing sustainable solutions for point-of-care health devices drug discovery affordable diagnostics biocompatible implants and remote health care including personalized telemedicine
+the idrp platform expected support the development various ehealth- and mhealth-based solutions for improving the quality healthcare and making available large segments the society
+the focus idrp augmenting existing methods for medical research using machine learning and artificial intelligence based approaches designing new and optimizing existing point-of-care health devices identifying novel methods for early diagnosis and personalized treatments creating platform use various electronic mechanical and bio-sensors for improving the remote health care facilities development new biodegradable metallic implants thrust areas smart healthcare idrp iit jodhpur
+iit jodhpur multiple labs are working various related domains collaboration with several external organizations such aiims jodhpur defense lab jodhpur actrec tmh mumbai and iit bombay
+these labs are appropriate candidates grow interdisciplinary labs and contribute the following areas follows key contributions various labs under smart healthcare idrp iit jodhpur
+the short-term deliverables from this idrp group will creating research platform bring experts from different domains related smart health care iit jodhpur generate financial support and provide mentorship phd scholars for conducting the research and development activities bring consultancy projects and external agencies on-board the post graduate programs medical technologies jointly offered iit jodhpur and aiims jodhpur aim foster innovation and produce pool medical technologists the country who shall develop globally competitive medical and healthcare technologies address the current well emerging challenges the future
+these programs have been conceived and designed way not only knit together the relevant key elements medical science and engineering technology but also have desired emphasis translational innovation technology management and entrepreneurship aspects realize deployable techniques technologies devices and systems medical healthcare domains
+ceative efficient and dynamic technology-enabled models for healthcare and health encounters between patient caregiver caregiver caregiver and patient patient medical technologies programs masters masters-phd and phd proposed jointly iitj and aiims jodhpur aim provide common platform for doctors and engineers fostering knowledge sharing and innovation leading development indigenous healthcare devices and systems through the process incubation and entrepreneurship
+this inherently structured program has been designed open and evolve create synergy between skill sets technologists and medical practitioners
+this will also create unique collaborative platform that integrates technology and medicine solve problems human health and encourage entrepreneurship healthcare technology
+the program offers equal number seats medical and engineering graduates and coursework offered jointly iitj and aiims jodhpur
+the course work followed hands-on immersive project work enabling extensive coherence and complementation amongst the team members build futuristic devices processes products and protocols
+why multi-disciplinary program innovation healthcare
+the nonlinear pace progress technology today will almost certainly create substantial market disruption healthcare spawning wave after wave opportunities for traditional healthcare organizations and new start-up companies alike
+there need for professionals with multi-disciplinary background with training entrepreneurship and business dynamics for meeting the challenges future transformations the healthcare technology
+this can not done only medical practitioners engineers management professionals
+the program targets generate manpower with multi-dimensional capability creative thinking deep knowledge and strong sense business
+department computer science and engineering school management and entrepreneurship and mba tech programme see business and industry around the world has been facing challenging situation due on-going havoc created covid- which not only sudden but also unique
+these are unlike situations where business continuity solutions are tested enough respond quickly
+the full impact the covid- situation unfolding gradually every day
+given its uniqueness many businesses were not fully prepared handle the situation
+for academic institutions challenge lies into developing new and format programs that help organization deal with situation like these
+tech-mba the most relevant and possibly the best thought-out program create technology leadership capability ferry the organization out this crisis
+rigorous journey intense learning the skills technologies applications and practices for the exploration and investigation existing data assets gain insight and not only drive business planning techscape the science technology and education journal iit jodhpur techscape the science technology and education journal iit jodhpur your browser does not support the video tag
+multilingualism education and technology some perspectives these languages are included the eighth schedule the indian constitution
+per the same census top two languages used india are hindi
+there are thirteen languages used more than one percent the total population india their mother tongue
+thousand people use sanskrit
+people having the same mother tongue also distributed over multiple states
+two languages have played important role the india role technology shaping education the future vistas delighted participate the foundation day programme the indian institute technology iit jodhpur
+privilege address this gathering the foundation day iit jodhpur
+this event has certain history
+samsung ar-vr innovation laboratory facility dedicated technological innovation new undergraduate programs iit jodhpur talking gloves language independent speech generation system various preordain situations result disease injury people and deprive them off with their natural ability communicate verbally
+the diseases which affect the voice development therapeutic leads for the treatment duchenne muscular dystrophy dmd patients enhancing student engagement large synchronous online mathematics class case study with working professionals roy philip george ravikant narayanan and subhashish banerjee how neurons can clear aggregation misfolded proteins
+hosting exceptional singularities different orders photonic systems nanomaterials and nanodevices for energy environment and healthcare chemical vapor deposition grown mos for sensing applications multilingualism education and technology some perspectives multilingualism education and technology some perspectives was the court language during the language the basic medium communication and understanding class-room based online learning environments
+efficiency knowledge transfer optimal when loss the channel i.e
+the medium communication minimum
+hence education the language which learners and teachers are most comfortable expected the most effective
+desirable that education imparted the language which most learners and teachers are comfortable
+expected that the majority the students will comfortable with the most popular language the region state
+this will the same for the teacher also
+however the students from minority language croups staying the region will not have that advantage
+the same time education only the mother tongue most popular language the state has the danger restricting opportunities for the students
+through longitudinal studies nakamura
+has been shown that there exists nonlinear relationship between and reading skills due the need for sufficient acquisition cognitive and linguistic resources and the need for sufficient acquisition oral language skills
+the association between and skills are small below threshold level learning and increase exponentially above that threshold value
+this exponential increase can enable successful transition from for biliteracy achievement
+assessment what student has learnt can made more accurately bilingual class-room even when concepts are taught
+since student can express themselves freely easier determine whether students have difficulty understanding the concept itself the language instruction
+science school level can largely taught through illustrations practical manifestations and experiments
+but appropriate teaching and learning process require language for communicating the principles through oral discussions through written material
+teachers need explain and students need answer questions
+language plays critical role the development concepts and doing reasoning using those concepts other words for solving problems applying these scientific principles
+the words used science class rooms belong two categories normal and technical
+typical examples technical words are genes biology momentum capacitance physics etc when used science terms every day words like attain new meanings
+other examples are chemistry diversity biology
+they become science words
+also some constructs like therefore hypothesized that bilingualism the class room from early age through proper design curriculum can ignite more creativity among individuals
+extensive surveys cognitive experiments and quantitative analysis are required for strengthening this hypothesis
+more heis and more programmes higher education will use the mother tongue local language medium instruction and offer programmes bilingually order increase access and ger and also promote the strength usage and vibrancy all indian languages
+private heis too will encouraged and incentivized use indian languages medium instruction and offer bilingual programmes linguistically unified digital single market dsm will impact education and health sector followed tourism and travel law and justice translation e-commerce entertainment incl
+arts creativity culture and cultural heritage media business incl
+various services and business intelligence applications security public services and administration government and finance
+ensuring better access multilingual data and services for all people opportunities can created for more
+this can form basis for the inclusiveness minorities and people with special needs
+thus wider context multilingualism helps remove barriers fosters collaboration and generates economic value and creates more cultural awareness
+education mother tongue essential for imbibing the sense pride the language and culture the root
+however education mother tongue must also empower individuals for accessing multilingual global knowledge
+there should impediment for global mobility
+multilingual education the key enabler for knowledge driven social equity
+education can only make india significant player the global economy
+multilingualism can ensure solid educational foundation for growth the country and its multi-dimensional multilingual culture and tradition
+baker baker foundations bilingual education and bilingualism
+clevedon multilingual matters cal expanding educational opportunity linguistically diverse societies
+washington center for applied linguistics
+cummins cummins interdependence first- and second-language proficiency bilingual children
+bialystok la.nguage processing bilingual children.cambridge cambridge university press
+pooja reddy nakamura thomas hoop chinmaya udayakumar holl language and the learning crisis evidence transfer threshold mechanisms multilingual reading south india the journal development studies doi
+degraff michel degraff the ecology language evolution latin america haitian postscript toward postcolonial sequel iberian imperialism and language evolution latin america salikoko mufwene ed. university chicago press michalko michalko thinking like genius eight strategies used the supercreative from aristotle and leonardo einstein and edison
+the futurist runco runco creativity
+theories and themes research development and practice
+san diego academic press
+lenihan lenihan the interaction language policy minority languages and new media study the facebook translations application
+unpublished phd thesis university limerick
+retrieved from department computer science and engineering the publications committee grateful all the people who are helping techscape move from strength strength
+remain committed our objectives making domain-specific and highly specialized knowledge accessible larger audience through this journal
+department humanities and social sciences samsung ar-vr innovation laboratory facility dedicated technological innovation samsung ar-vr innovation laboratory facility dedicated technological innovation the augmented reality and virtual reality innovation lab iit jodhpur was established november
+the lab joint initiative between iit jodhpur and samsung institute india-delhi sri-d
+the lab located the department computer science and engineering was virtually inaugurated shri ajay prakash sawhney secretary ministry electronics information technology government india the esteemed presence ms. mugdha sinha secretary art literature culture government
+this occasion other dignitaries who were also present included mr. deokho kim managing director samsung research development institute delhi dr. kaushik saha cto samsung institute india and prof. santanu chaudhury director iit jodhpur
+assistant professor department computer science and engineering new undergraduate programs iit jodhpur new undergraduate programs iit jodhpur b.tech
+civil and infrastructure engineering semester
+important option pursue entrepreneurship and engineering innovation available for the willing student the b.tech
+chemical engineering iit jodhpur full opportunities and flexibilities for the students
+sky the limit b.tech
+materials engineering curriculum designed cover the breadth and adequate depth through foundational courses program compulsory courses program elective courses and open electives
+courses such scientific computation machine learning data structure and algorithm signals and systems and computational materials modelling are made integral part the b.tech
+curriculum equip the students with relevant skill sets required for the emerging industry-demanding areas computational materials design process modelling process control structural health monitoring and predictive maintenance etc. name few
+courses such electronic materials materials for energy storage and conversion smart materials have been made program compulsory keeping view the increasing demand new functional materials electronics and energy sectors
+the program compulsory and program electives are offered from wide basket courses from four major streams materials engineering structural materials functional materials computational materials engineering and process metallurgy
+for further depth the curriculum the department also offers optional specializations these major streams
+the students can choose either department specialization interdisciplinary specialization demand-driven areas such artificial intelligence energy materials smart healthcare etc. and may b.tech
+project the area specialization
+the unique undergraduate program offers several options the students who based their interest can choose department specialization interdisciplinary specialization minor areas such data science management and entrepreneurship
+the students can also opt b.tech.-mba dual degree
+program offers unique flexibility students plan their career path based their interest while taking industry requirement into consideration
+the students will part technological innovations for solving engineering and social problems through materials solutions close collaboration with industry
+the internationalization academic programs and research activities becoming important for academic institutes india due thrust towards globalization education system and introduction new education policy
+iit jodhpur made concentrated efforts during last one year establish connect with the global universities for exploring possibilities related student-faculty exchange programs joint research guidance and projects sharing resources for mutually beneficial goals joint academic programs joint workshops and conferences etc
+the institute has signed mous with multiple universities the recent past meet some these objectives
+university western australia uwa australia ranked global world ranking and the mou was signed during september for period five years encourage faculty exchange joint research activities conducting joint conferences and other academic meetings exchange academic materials and information and exchange students
+virtual mou signing ceremony with university western australia ranked global world ranking and the mou was signed during october for period five years
+the mou signed with objective explore international transfer and mobility programs for students and faculty members developing joint academic programs for working professionals exploring jointly supervised phd and masters programs targeted areas
+ranked global world ranking and the mou was signed during december for period five years explore joint teaching and research activities and supervision joint phd and m.tech programs targeted areas
+the mou was signed during october for period five years explore reciprocal exchange students for research study faculty exchange joint research activities and publications co-supervised thesis work joint funding research and educational projects and other mutually agreeable activities
+the mou was signed during november for period five years explore academic and administrative collaborations mobility students and academic staff members exchange academic information joint research publications organizing joint conferences and seminars etc
+associate dean international relations iit jodhpur the emergence the environmental humanities beyond boundaries the age the anthropocene difficult dialogues while the anthropocene epoch still remains unofficial unit geologic time and has not been formally adopted the international union geological sciences iugs which names and defines epochs there denying that our present societal changes have caused and continue cause tremendous dent the blue planet
+taken its entirety the planetary ecological crisis has presently reached magnitude perhaps even beyond human comprehension
+depletion natural habitats global warming acidification oceans climate anomalies and systematic subversion indigenous cultures are some the issues that instil sense urgency and desperate need act halt global ecological decimation
+the great derangement climate change and the unthinkable reimagining sociocultural entanglements through environmental humanities how does the knowledge human entanglement with the environment affect cultural production
+what specific power structures mean society large
+are there literary texts genres creative nonfiction and fiction art installations aesthetic digitization visual narratives experiential data all that which offer alternative voices and insights that are inclusive socially equitable and environmentally sustainable
+these alternatives help reimagining our socio-cultural structures that complement mainstream scientific discourses sustainable solutions and development
+environmental humanities often poses these questions simultaneously providing equitable space for innovative cultural strategies and forms that are willing beyond the conventional academic engagement teaching and research
+environmental narratives around the world are often disparate and unequal sometimes where voices are muffled for various reasons and seek urgent international attention since are all participants this shared and troubled planet
+environmental humanities discourse seeks address these issues respectfully and sensitively
+clarion for sustainable societies and self-reliance have been consistently reiterated the government india
+self- reliance the need the hour with focus sustainable conomies infrastructure systems demography and demand the five pillars iit jodhpur with international public outreach grant from germany and seed grant funding from iit jodhpur decided create short documentary film showcase remote indian village the rajsamand district that has managed model village for self-reliance uplifting story unique remote village india called piplantri
+the village situated the rajsamand district india and celebrates the birth every girl child planting trees
+situated the confluence environment local ecologies mining gender education empowerment and self-reliance the film documents this model village which exemplar the air hangs dense with peace and silence winter morning this odd acre spectacular campus where live
+lack raucous humans has made the campus stark and naked
+birds all kinds are avian-circadian rhythm keepers
+the great derangement climate change and the unthinkable paperback edition
+chicago london the university chicago press
+heise christensen and niemann eds. the routledge companion the environmental humanities slovic rangarajan and sarveswaran eds.
+lanham maryland lexington books
+you tube link for the film associate professor department humanities social sciences roy philip george ravikant narayanan and subhashish banerjee quantum bits qubits play vital role quantum computation and able manufacture qubits will prerequisite for any quantum lab
+qubits differ from normal bits the fact that instead being limited either exists superposition and can entangled
+our short term goal was manufacture and characterize two qubit bell states using spontaneous parametric downconversion spdc which would act the groundwork for future quantum experiments
+bell states are four maximally entangled qubit states all which have maximal value
+these are qubit states which are equal superposition that takes one the following four forms confirm that are indeed producing the bell state any other entangled state choose some means characterizing and also representing the produced state needs adopted and quantum state tomography just that
+quantum state analogous the previous example but there are some very stark differences
+until measured quantum system assumed not any single state
+other words quantum system thought existing all possible states simultaneously
+this property referred superposition
+this means that quantum mechanics deals probabilities instead actual values
+measurement returns single value but disturbs the quantum system way that longer superposition
+other words measurement will give classical state from quantum state taking away the superposition
+therefore essential discuss the methods state representation
+there are two types states pure states and mixed states
+the state question can described state vector figure the kind setup used for tomography the state obtained from spdc the figure shows the kind setup used for tomography the state obtained from spdc
+however this the case for qubit tomography
+the qubit the basic unit quantum information and computing
+analogous the classical bit which can either zero one and the basis current computational technology
+the qubit differs the fact that more superposition the two states and
+with superposition can encode exponential amount information that can scale solution better than classical computing
+such qubits are represented ideal two-state quantum system
+different known states where the number qubits the unknown state
+the goal tomography reconstruct the density matrix the unknown quantum state from the set coincidence counts
+for this will need introduce family matrices which are some way connected the projector states
+these are termed the matrices
+these matrices are required possess certain properties
+they must form orthonormal basis and more importantly they should able express any matrix terms product between itself and the matrix
+mathematically this will look like any matrix the same dimensions matrices can derived from the pauli spin matrices
+the second property allows for the density matrix expressed terms the matrices
+cutting the end can shown that the density matrix can obtained from the coincidence counts through expression that involves family matrices through some rigorous mathematical manipulation sample set coincidence count values lifted from literature can used verify the competence the mathematica code written
+for the coincidence data set were able the correct density matrix
+this meant that when eventually acquire coincidence data from our own experiment could obtain the tomographic density matrix the button with the full knowledge that was accurate
+however the results obtained through tomographic measurement techniques often have certain problems
+most the time the results obtained violate basic but very important principles like positivity
+the density matrices obtained using this technique are often unphysical
+the culprits are the statistical fluctuations the coincidence counts well experimental inaccuracy
+what this means that the counts collected from experiment may not accurate imagined
+there are several factors that can cause coincidence count irregularity such spurious counts from the detector stray background light and other factors have control over
+however this does not mean that quantum tomography useless
+the technique maximum likelihood estimation can employed this scenario iron out the kinks
+mle constrained optimization technique where the space all allowed physical density matrices searched using the optimization algorithm for the one with the highest probability result the measured counts
+mle three step process generate formula for explicitly physical density matrix
+this matrix should inherently possess all the necessary properties proper density matrix such being hermetian normalized and positive semi-definite
+this matrix should function real variables called the t-parameters and the matrix itself shall represented which quantifies how good the density matrix relation the experimental data obtained
+use some standard optimization technique find the optimal set t-parameter values once the optimal t-parameter values are obtained these values can substituted into the expression for and the resulting matrix will the best estimate for the density matrix derived from the experimental data
+this matrix can represented
+performed mle the density matrix obtained earlier and ended with perfectly physical density matrix able characterize the state being generated any quantum optics experiment paramount and the moment are fully equipped tackle qubit characterization and have the knowhow extend these techniques characterize states with any number qubits
+advances atomic molecular and optical physics vol
+how neurons can clear aggregation misfolded proteins
+repair against neurodegeneration how neurons can clear aggregation misfolded proteins
+repair against neurodegeneration the maintenance cellular homeostasis essential for survival and cells have multiple systems for with the ubiquitin-proteasome system ups and autophagy being the two major ones
+the ups generally involves targeting smaller proteins and polypeptides for degradation and autophagy involves degradation larger proteins their aggregates and even cellular organelles like mitochondria and the
+the ups crucial regulatory system for maintenance the proteostasis the cell cytosol and dysregulation and imbalances this system can increase the propensity for the aggregation cellular proteins
+this aggregation misfolded proteins and their accumulation can lead the genesis different neurological pathologies and imperfect ageing
+this system involves the sequential action certain enzymes order tag the target protein with the small protein ubiquitin
+consequently this ubiquitinated protein can marked for proteasomal degradation maintain the protein homeostasis the cell
+the key enzymes are which activates ubiquitin which conjugates ubiquitin and finally
+acting sequentially and and are involved activation ubiquitin and transfer this thioester ubiquitin the and lastly catalyses the formation the isopeptide bond between ubiquitin and the target protein
+our lab focuses different enzymes like lrsam mgrn among others well the proteasome investigate their involvement homeostasis
+also study the effects their perturbations e.g. mutations the cellular protein quality and aggregation
+also investigate the effect different natural and synthetic compounds and nanoparticles different components ups and their effects cellular physiology normal and disease conditions
+our research interests also lie the chaperone network the cell and its association with the ups
+any deviation function autophagy may lead serious diseased conditions like neurodegeneration
+the failure autophagic machinery may lead accumulation aggregated cytotoxic misfolded proteins neurons and lead degeneration neurons
+the pathophysiology many neurodegenerative diseases has the common link failed autophagy mechanisms
+there are several molecules and atg genes that are involved autophagy with intricate pathways maintaining the autophagic flux the cells
+all these pathways and molecules are potential therapeutic targets for modulation autophagy diseased condition
+our lab interested studying this complex mechanism different diseased conditions and attempting establish the link between them
+can identify the co-localization autophagic target molecule like and can explore the autophagic status different cell types different conditions
+can identify new drug molecules that are interacting with autophagic molecules and are presenting desired effects
+our team focuses investigating multiple aspects the above-mentioned systems protein quality control and their regulation and modulation improve our understanding this machinery and neurodegenerative diseases
+associate professor department bioscience bioengineering hosting exceptional singularities different orders photonic systems for unconventional device applications hosting exceptional singularities different orders photonic systems for unconventional device applications quantum systems singularity appears degeneracy that indicates particular point the system parameter space where two more eigenvalues can exist simultaneously i.e. where the corresponding states have the same value energy upon measurement
+general class hamiltonian can represented analytic functions except some singularities the complex parameter space which are called exceptional points
+even though such concept eps was introduced purely mathematical context after long time the physical interpretation eps connection the avoided resonance crossings arcs among the coupled resonance states was first reported heiss and sannino the context quantum chaos open systems
+while two-level system exhibiting arc the coupled eigenvalues and corresponding eigenstates the underlying hamiltonian simultaneously coalesce and hence are analytically connected through square-root singular point
+more specifically such can called second-order
+after coalescence there exists only one independent eigenvector that becomes self-orthogonal and takes huge magnitude
+hence the eigen-space dimensionality collapses and therefore the underlying hamiltonian becomes defective referring the topological defect
+this context order three can defined the coalescence three coupled states however the presence two connecting among three coupled states can lead the similar topological functionalities
+the term 'coalescence define genuinely different from conventional degeneracy like diabolic point that usually however not only appears hermitian systems where only two eigenvalues coincide but the corresponding eigenstates still remain independent and orthogonal
+over the past two decades extensive theoretical well experimental efforts have been put forward explore the fundamental features the second-and third-order eps wide range open systems such optical microcavity and waveguide arrangements laser systems photonic crystals and also some non-optical systems including atomic spectrum microwave systems and opto-mechanical systems
+especially the photonics domain recent advanced technologies implement eps various gain-loss assisted photonic systems offer potential platform meet range interesting applications associated with the topological control light-matter interactions
+the most astonishing applications eps have schematically been shown figure
+instead the presence plays crucial role for sensing the external perturbation where the order the eps dictates the enhancement the sensitivity measurement
+system operating around the resulting eigenvalue splitting proportional the perturbation strength say
+the other hand for system with -order exceptional point the splitting induced the perturbation scales the branch point behavior the eps can established encircling particular with sufficiently slow variation coupling control parameters which yield successive state-transfer phenomenon among the corresponding coupled states
+the coupled eigenvalues adiabatically exchange their positions from their respective riemann sheets parameter dependent eigenvalue plane besides accumulating additional berry phase one the associated eigenstates
+such state-transfer process has schematically been shown figure
+now consider dynamical time length-scale dependent parametric variation around then the system adiabaticity breaks down enabling nonadiabatic dynamics the coupled eigenstates with asymmetric population transfer
+one the eigenstates that evolve with lower average loss behaves adiabatically and the others behave non-adiabatically
+such asymmetric state-dynamics are associated with the chiral property the underlying system where regardless the choice inputs the direction the encirclement process decides the expected output
+have modulated the interactions among the chosen coupled cavity-states via special arcs phenomena
+have adopted the standard scattering-matrix -matrix formalism calculate the cavity-states where the complex poles the associated -matrix appearing the fourth quadrant the complex frequency plane represents the physical cavity-states
+now varying the coupling control parameters have encountered investigating the coalescence two coupled cavity-states can seen figure
+similarly can identify multiple among different pairs coupled states within chosen frequency range
+has been observed that under one-to-one coupling restriction between the cavity states multiple encountered the system parameter space are distributed along straight-line which has been termed exceptional line
+the presence exceptional line offers new degree-of-freedom cavity-state manipulation such specialty optical cavities
+now encircling particular the parameter plane have explored robust flip-of-state mechanism where two corresponding coupled states exchange their initial positions the complex figure schematic planar step-index optical waveguide
+dynamical encirclement scheme with length dependent gain-loss distribution
+chiral light dynamics following dynamical encirclement scheme where irrespective the inputs both the coupled modes are converted particular dominating mode depending the direction encirclement process
+nonchiral light dynamics following dynamical encirclement scheme where irrespective the inputs and the direction encirclement the coupled modes are converted particular dominating mode
+the topological applications eps have immense potential boost integrated optical technologies the near future
+this context instead only and the chiral aspect higher-order eps the order more than three can explored using suitable optical devices which would useful for selective higher-order mode conversion
+eps can implemented optical systems hosting photonic band-gap guided modes which would open entirely new direction the context topology restricted light guidance waveguide lattices and disordered optical systems
+moreover the research community has been looking forward the appropriate implementation eps optical fibers which would certainly bring revolution the future all-optical communication systems
+berlin heidelberg springer-verlag online
+available chemical vapor deposition grown mos sub sub for sensing applications chemical vapor deposition grown mos since the isolation graphene geim and novoselov two-dimensional materials have opened new avenues for developing next-generation electronics devices
+semiconducting mos with tunable bandgap being the frontrunner layered transition metal dichalcogenides tmdcs family has grabbed the renewed interest the research community providing unprecedented device performance the atomic scale
+our group research focused most vibrant gas and light sensing applications chemical vapor deposition cvd grown mos mos nanostructures for gas sensing applications different nanostructures including horizontal flakes vertical flakes and nanowires network the mos were synthesized using the cvd process and examined for gas sensing characteristics explore the role different adsorption sites mos
+welcome the office students the office students acts link between students student facilities faculty and the administration iit jodhpur
+the sole motive the office create atmosphere that promotes personal and academic development students organizing various activities and programs and providing them necessary support thereby enhancing the overall student experience during their tenure iit jodhpur
+the office headed the associate dean students and its activities are coordinated assistant registrar students superintendent students project staff and officers
+since its inception the office students has been working extensively towards integration activities streamlining various processes
+the core purviews the office students may categorized under the following the office corresponds with the ministries government agencies regarding various scholarships workshops events conferences etc disbursal teaching assistantship conducting orientation program for new students issuance various certificates namely bonafide certificate objection certificate character certificate etc
+student activities that form major domain under the office range from but are not limited gymkhana activities counseling services alumni relations and placements and internships
+various outreach programs are organized the office with the aim creating awareness various government private schemes that can beneficial the students
+few recent outreach programs mention are the cii workshop prime minister fellowship for doctoral research and the visit discussion with
+naval jit kapoor joint secretary ministry tribal affairs regarding scholarship schemes and grievance redressal
+the responsibilities office students include the following disbursement teaching assistantship providing guidance for students regarding various state and national level scholarships fee remissions for ews students
+effectuating various workshops non-graded courses etc
+coordinating and supervising student gymkhana activities under different societies
+enthusing students conduct and participate cultural events
+rendering support students organizing various festivals like ignus varchas nimble spandan and various other cultural literary events like spicmacay programs
+facilitating and overseeing student election process and working with the elected students representatives various issues concerning the students during their period stay iit jodhpur managing student hostels and mess dining facilities and other amenities within the campus guiding and preparing students for internships placements
+organizing training programs make the students employable and equip them with the skills essential build rewarding career for themselves
+constantly working towards student wellbeing through counseling services and helping them achieve higher levels maturity and motivation n.h. jodhpur india campus life office students iit jodhpur indian institute technology jodhpur started its journey along with seven other iits established the ministry human resource and development mhrd government india ensure quality technical education reaching students from all strata society
+the institute celebrating its year growth the academic sector the year with promise conglomerate technical science and humanities education that provides wholesome development students
+the institute has embraced latest pedagogical techniques provide state-of-the-art technical education with the help set committed faculty members having expertise different fields technology science and arts
+present the institute offers total four undergraduate and several post graduate programs through nine departments
+the institute has introduced set brand new post graduate programs topical areas with two new departments namely civil engineering and chemical engineering
+aspiring students have many questions mind related the institute
+few such frequently asked questions are addressed and are pertaining the following categories send your unanswered questions office students n.h. jodhpur india scholarships office students iit jodhpur the office students serves communication channel for various scholarship schemes launched state and central government bodies
+the office administration intimates motivates guides and assists students applying for any applicable scholarships financial aid
+the office also performs correspondence between the institute and government agencies
+few the scholarships under the umbrella the institute are follows scholarship for top class students scholarship for top class students fee remission for
+tech students per moe guidelines general guidelines for utilization pmrf research grant national scholarship for higher education students for the financial year top class education scheme for students promotion science education pose for siddhartha special scholarship for the details scholarship fellowship interest subsidy fee remibursement etc provided students ministries departments autonomous bodies finanical n.h. jodhpur india verification office students iit jodhpur for the official verification student documents mandatory follow the procedure through the link provided below
+step register request generate request the link and complete the required actions official organization name person registered address etc
+full name roll number and specific documents verified
+keep this request safe for all future correspondence
+the office will review the submitted details and documents
+you will receive notification once the office accepts the request
+the following charges are applicable under through verification portal for verification documents seeking reply through post courier once the request accepted the payment link will automatically activate
+make the payment only through the same portal link
+download the payment receipt after successful transaction
+the verification request will processed within working days after receipt payment
+any deficiency clarification required will communicated the agency
+the final verification report will issued after completion and can downloaded from the portal itself
+n.h. jodhpur india facilities office students iit jodhpur three-storied fully air conditioned modern dining building mess spanning floors and caters students once
+constantly revised and monitored student representative bodies separate veg and non-veg preparation and serving facilities separate food court serving vast range ala carte state the art insulated building providing comfortable temperatures pan year high speed wifi and lan connections filters and water coolers and hot water geysers each floor housekeeping laundry and maintenance facilities available sports and recreational facilities room reading room art and music room carom table tennis indoor football snooker chess badminton play area gymnasiums separate green area and large parking area for student conveyances regatta committee for hostels ensuring overall development hostel residents conducting various activities from time time
+primary health centre phc has been started the permanent campus iit jodhpur from june
+iit jodhpur provides round-the-clock health care facilities students faculty and staff members and their dependents the institute
+this fully equipped and self-sufficient facility run goyal hospital research centre private limited jodhpur contract under the supervision institute medical officers and medical service user committee
+presently the following facilities are available the primary health centre phc
+cricket football basketball volleyball lawn tennis badminton grounds dedicated physical training instructor and national level coaches for each sport bus facility for students and fro from iit campus jodhpur city daily basis closely monitored the logistics office for timings and bus numbers order comfortably accommodate one and all availability paid car taxi service well connected local government transport system well furnished air-conditioned guest house can used students parents per the availability n.h. jodhpur india academics office students iit jodhpur the institute offers several academic programs bachelors masters and ph.d. level iit jodhpur has established number under graduate teaching and research laboratories that are equipped with state art facilities
+rich collection books every subject being taught the institute thesis project reports and faculty publications fully air-conditioned and wifi connected storey building with elevator facility gigabit lan with gbps internet bandwidth and equipped with computers terminals are running windows and gnu linux operating systems across the campus licensed software like matlab mathematica cadence mentor graphic ansys pscad and solidworks
+wi-fi service enabled the academic and residential areas high performance computing cluster for scientific research n.h. jodhpur india student life iit jodhpur office students iit jodhpur iit jodhpur assures holistic development students
+the institute provides excellent academic environment that allows nurturing multidimensional talents student
+through students gymkhana the institute creates ample opportunity for student hone their skills various extra and co-curricular activities
+the students gymkhana student body comprised seven student societies namely students
+the societies are headed student secretaries and the gymkhana led student general secretary
+through various clubs under each societies both extra-curricular and co-curricular activities are organized throughout the academic year
+students iit jodhpur participate various national and international level events and bring accolades
+flagship events different societies keep the campus atmosphere colourful and vibrant
+functions accordance with the provisions contained sexual harassment women workplace prevention prohibition and redressal act established create safe and active environment which boosts all round developments women members several conferences and workshops being conducted from time time covering topics like women health gender sensitization gender intelligence etc has desisted any kind discrimination against students and employees and categories dedicated team comprising faculty member and senior administrative officer address any related matters police station located few hundred meters away from the institute
